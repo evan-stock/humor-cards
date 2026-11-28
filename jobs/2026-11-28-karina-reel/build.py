@@ -13,7 +13,7 @@ T = '/tmp/kkkarina'; os.makedirs(T, exist_ok=True); os.makedirs(os.path.join(HER
 W, H, BAND = 1080, 1920, 440; VH = H - BAND
 JUA = f'{F}/BMJUA.otf'; PB = f'{F}/Pretendard-Bold.otf'; PX = f'{F}/Pretendard-ExtraBold.otf'; LOGO = os.path.join(ROOT, 'brand', 'logo.png')
 YEL = (255, 214, 10)
-VID = os.path.join(HERE, 'src', 'v01.mp4'); BGM = os.path.join(HERE, 'src', 'bgm.mp3'); BGM_AT = 65.0; LABEL = '영상: 인스타 @bythepulse'
+VID = os.path.join(HERE, 'src', 'v01.mp4'); BGM = os.path.join(HERE, 'src', 'bgm.mp3'); BGM_AT = 65.0; LABEL = ''  # 사용자(11-29): bythepulse는 2차 창작자라 출처 표기에서 뺌
 CROP = 'crop=880:960:0:0'; VW = W; VHH = round(960 * W / 880 / 2) * 2; VY = BAND + 40
 PARTS = [(0.0, 12.4)]   # 원본 전체
 SC = [  # (자막, 시작 초(완성본 기준), 길이)
