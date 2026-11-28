@@ -120,7 +120,7 @@ k0 = 2 + len(caps)
 fc += f';[{k0}:a]atrim=0:{TOTAL:.3f},aresample=44100,aformat=channel_layouts=stereo[orig]'  # 사용자(11-29): 배경음악 빼고 무음 + 효과음만; k0 += 1
 mix = ['[orig]']
 for j, (_, t0) in enumerate(SFXS):
-    fc += f';[{k0 + j}:a]aresample=44100,aformat=channel_layouts=stereo,volume=-8dB,adelay={int(t0 * 1000)}|{int(t0 * 1000)}[x{j}]'; mix.append(f'[x{j}]')
+    fc += f';[{k0 + j}:a]aresample=44100,aformat=channel_layouts=stereo,volume=0dB,adelay={int(t0 * 1000)}|{int(t0 * 1000)}[x{j}]'; mix.append(f'[x{j}]')
 fc += f";{''.join(mix)}amix=inputs={len(mix)}:duration=longest:normalize=0,atrim=0:{TOTAL:.3f}[aout]"
 out = os.path.join(HERE, 'out', 'reel.mp4')
 subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, *ains, '-filter_complex', fc, '-map', '[vout]', '-map', '[aout]', '-t', f'{TOTAL:.3f}',
