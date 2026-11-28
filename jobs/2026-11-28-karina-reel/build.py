@@ -115,9 +115,9 @@ for i in range(len(SC)):
     a = 0 if i == 0 else starts[i] - 0.02; b = (starts[i] + SC[i][2]) - 0.02
     fc += f";[{last}][{i + 2}:v]overlay=0:0:enable='between(t,{a:.3f},{b:.3f})'[c{i}]"; last = f'c{i}'
 fc += f";[{last}]setsar=1,format=yuv420p[vout]"
-ains = ['-ss', f'{BGM_AT}', '-i', BGM] + sum((['-i', f'{SFX}/{n}.mp3'] for n, _ in SFXS), [])
+ains = ['-f', 'lavfi', '-t', f'{TOTAL:.3f}', '-i', 'anullsrc=r=44100:cl=stereo'] + sum((['-i', f'{SFX}/{n}.mp3'] for n, _ in SFXS), [])
 k0 = 2 + len(caps)
-fc += f';[{k0}:a]atrim=0:{TOTAL:.3f},aresample=44100,aformat=channel_layouts=stereo,loudnorm=I=-16:TP=-1.5,afade=t=in:d=0.3,afade=t=out:st={TOTAL - 0.8:.3f}:d=0.8[orig]'; k0 += 1
+fc += f';[{k0}:a]atrim=0:{TOTAL:.3f},aresample=44100,aformat=channel_layouts=stereo[orig]'  # 사용자(11-29): 배경음악 빼고 무음 + 효과음만; k0 += 1
 mix = ['[orig]']
 for j, (_, t0) in enumerate(SFXS):
     fc += f';[{k0 + j}:a]aresample=44100,aformat=channel_layouts=stereo,volume=-8dB,adelay={int(t0 * 1000)}|{int(t0 * 1000)}[x{j}]'; mix.append(f'[x{j}]')
