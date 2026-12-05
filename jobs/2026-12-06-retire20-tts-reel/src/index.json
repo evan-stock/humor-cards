@@ -1,0 +1,22 @@
+[
+ {
+  "no": 1,
+  "file": "src/01.jpg",
+  "url": "https://i3.ruliweb.com/img/26/07/06/19f3654e7844d1021.webp",
+  "size": [
+   522,
+   424
+  ],
+  "format": "webp"
+ },
+ {
+  "no": 2,
+  "file": "src/02.jpg",
+  "url": "https://i1.ruliweb.com/img/26/07/06/19f3655236f4d1021.webp",
+  "size": [
+   250,
+   202
+  ],
+  "format": "webp"
+ }
+]
