@@ -2,6 +2,6 @@
 사용자: "앞으로 오늘자 게시물 기획해달라 하면 이 틀로". 참고: daily_health_focus 그리드.
 - 4:5(1080x1350), 위 흰 띠 220px에 검은 제목(Pretendard Black, 1~2줄), 아래 AI 사진 꽉 채움. 로고·딱지·움직임 없음.
 - 형식: ① 단체/장면 사진 한 장 "요즘 ○○ 특" ② 위아래 비교 "남들 vs 나" ③ 4분할 투표 "몇 번까지 가능?"(번호 원 + 흰 라벨)
-- 그림: cardnews drafts/gemini_image.json(gemini-3-pro-image, 2K) → gemini-image 워크플로. 4분할은 같은 사람 2x2 한 장으로 뽑아 잘라 쓴다(feed_grid.py).
+- 그림: cardnews drafts/gemini_image.json(기본 Flash 이미지 모델. Pro는 사용자 허락 후 "allow_pro": true 일 때만, 2026-12-07 사용자) → gemini-image 워크플로. 4분할은 같은 사람 2x2 한 장으로 뽑아 잘라 쓴다(feed_grid.py).
 - 주제 축: 외모·돈·열등감·'정병 포인트'(키·탈모·피부처럼 사람들이 집착하는 콤플렉스. 실제 정신질환 묘사 아님) + 남녀·세대 갈등. 캡션 첫 줄은 사람들이 듣고 싶은 말(공감·위로).
 - 게시: 사용자가 앱에서 직접(음원 넣으려고). 이미지 + captions + 추천 노래만 넘긴다. 자동 게시 안 함.
