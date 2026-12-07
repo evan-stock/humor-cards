@@ -2,7 +2,7 @@ import sys, os, subprocess
 from PIL import Image, ImageDraw, ImageFont
 SRC, OUT = sys.argv[1], sys.argv[2]
 F = "/home/claude/humor-cards/fonts/Pretendard-Black.otf"
-W, H, TOP = 1080, 1920, 450   # 제목은 프로필 격자(가운데 3:4, y 240~1680) 안에 들어오게
+W, H, TOP = 1080, 1350, 220
 def find(n):
     for e in ("png", "jpg"):
         p = f"{SRC}/{n}.{e}"
@@ -17,14 +17,14 @@ def base(lines):
     f = ImageFont.truetype(F, size)
     for t in lines:
         while d.textlength(t, font=f) > W-50: size -= 2; f = ImageFont.truetype(F, size)
-    lh = size*1.22; y0 = 250 + (TOP-250-lh*len(lines))/2
+    lh = size*1.22; y0 = (TOP-lh*len(lines))/2
     for i, t in enumerate(lines): d.text((W/2, y0+i*lh+lh/2), t, font=f, fill="black", anchor="mm")
     return c, d
 def label(d, t, cx, y, size=56):
     f = ImageFont.truetype(F, size); d.text((cx, y), t, font=f, fill="white", anchor="md", stroke_width=8, stroke_fill="black")
 def save(name, c):
-    os.makedirs(f"{OUT}/{name}/out", exist_ok=True); o = f"{OUT}/{name}/out"
-    c.save(f"{o}/cover.jpg", quality=93)
+    os.makedirs(OUT, exist_ok=True); c.save(f"{OUT}/{name}.jpg", quality=93)
+    return
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", "30", "-i", f"{o}/cover.jpg",
         "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-t", "3", "-c:v", "libx264", "-pix_fmt", "yuv420p",
         "-preset", "medium", "-crf", "18", "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", f"{o}/reel.mp4"], check=True)
