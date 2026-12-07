@@ -1,10 +1,11 @@
 {
- "approved": true,
- "publish_at": "2026-12-07T21:00:00+09:00",
+ "approved": false,
+ "publish_at": "manual",
  "format": "reel",
  "video": "out/reel.mp4",
  "cover": "out/cover.jpg",
  "length_sec": 3.0,
  "caption": "암막커튼, 배달용기 탑, 손도 안 댄 운동가방\n이거 게으른 게 아니라 지친 거래\n나만 이런 거 아니면 좋아요 눌러주셈\n🎨 ㅋㅋ상회 제작 (AI 그림)\n\n#ㅋㅋ상회 #자취방 #20대 #번아웃 #자취",
- "source": "AI 생성 이미지: Gemini(gemini-3-pro-image)로 cardnews drafts/gemini_image.json → state/gemini_image/kkt_*. 실존 인물 아님. 상단 검은 제목(Pretendard Black)+사진 한 장, 로고 없음. 정지 이미지 3초 영상(움직임·효과음 없음, 무음 트랙). 참고: daily_health_focus '○○ 특' 형식."
+ "source": "AI 생성 이미지: Gemini(gemini-3-pro-image)로 cardnews drafts/gemini_image.json → state/gemini_image/kkt_*. 실존 인물 아님. 상단 검은 제목(Pretendard Black)+사진 한 장, 로고 없음. 정지 이미지 3초 영상(움직임·효과음 없음, 무음 트랙). 참고: daily_health_focus '○○ 특' 형식.",
+ "note": "사용자가 앱에서 직접 올림(음원 넣기). 자동 게시 취소 2026-12-07 12:22"
 }

@@ -1,10 +1,11 @@
 {
- "approved": true,
- "publish_at": "2026-12-08T09:00:00+09:00",
+ "approved": false,
+ "publish_at": "manual",
  "format": "reel",
  "video": "out/reel.mp4",
  "cover": "out/cover.jpg",
  "length_sec": 3.0,
  "caption": "월요일 아침 지하철에서 거울 보면 딱 이 얼굴임\n연봉 3천이면 다 이렇게 산다, 너만 그런 거 아님\n본인 출근 얼굴 몇 번째랑 닮았는지 댓글ㄱ\n🎨 ㅋㅋ상회 제작 (AI 그림)\n\n#ㅋㅋ상회 #직장인 #출근 #월요일 #연봉",
- "source": "AI 생성 이미지: Gemini(gemini-3-pro-image)로 cardnews drafts/gemini_image.json → state/gemini_image/kkt_*. 실존 인물 아님. 상단 검은 제목(Pretendard Black)+사진 한 장, 로고 없음. 정지 이미지 3초 영상(움직임·효과음 없음, 무음 트랙). 참고: daily_health_focus '○○ 특' 형식."
+ "source": "AI 생성 이미지: Gemini(gemini-3-pro-image)로 cardnews drafts/gemini_image.json → state/gemini_image/kkt_*. 실존 인물 아님. 상단 검은 제목(Pretendard Black)+사진 한 장, 로고 없음. 정지 이미지 3초 영상(움직임·효과음 없음, 무음 트랙). 참고: daily_health_focus '○○ 특' 형식.",
+ "note": "사용자가 앱에서 직접 올림(음원 넣기). 자동 게시 취소 2026-12-07 12:22"
 }
