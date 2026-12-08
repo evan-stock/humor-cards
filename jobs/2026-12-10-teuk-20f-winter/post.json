@@ -1,10 +1,11 @@
 {
- "approved": true,
+ "approved": false,
  "format": "carousel",
- "publish_at": "2026-12-09T10:30:00+09:00",
+ "publish_at": "now",
  "files": [
   "out/01.jpg"
  ],
  "caption": "숏패딩, 회색 트레이닝 바지, 어그 아니면 흰 운동화\n명동 가면 이 조합 10명은 무조건 봄\n솔직히 편하고 예쁘면 그만 아님?\n주변 20대 여자 태그하고 가셈ㅋㅋ\n🎨 ㅋㅋ상회 제작 (AI 그림)\n\n#ㅋㅋ상회 #20대 #겨울패션 #숏패딩 #공감",
- "source": "AI 이미지: 사용자가 Gemini로 생성(Claude 프롬프트, 벤치 daily_health_focus '요즘 10대 여자 패션 특' 형식). 제목 합성 Pretendard Black 4:5."
+ "source": "AI 이미지: 사용자가 Gemini로 생성(Claude 프롬프트, 벤치 daily_health_focus '요즘 10대 여자 패션 특' 형식). 제목 합성 Pretendard Black 4:5.",
+ "rejected": true
 }

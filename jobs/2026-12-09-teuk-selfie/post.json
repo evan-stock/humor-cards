@@ -1,10 +1,11 @@
 {
- "approved": true,
+ "approved": false,
  "format": "carousel",
- "publish_at": "2026-12-09T18:00:00+09:00",
+ "publish_at": "now",
  "files": [
   "out/01.jpg"
  ],
  "caption": "셀카 보정 어디까지가 양심이냐는 얘기 또 나옴\n2번까지는 다들 하니까 괜찮다는 쪽\n4번은 소개팅 나가면 사기라는 쪽\n몇 번부터 선 넘은 건지 댓글로 싸워주셈\n🎨 ㅋㅋ상회 제작 (AI 그림)\n\n#ㅋㅋ상회 #셀카 #보정 #소개팅 #공감",
- "source": "AI 이미지: 사용자가 다른 AI 툴로 생성(Claude가 프롬프트 제공, 2026-12-09). 제목·번호·라벨 합성은 jobs/2026-12-07-teuk-vote/feed_grid.py 틀(4:5, 로고 없음). 실존 인물 아님."
+ "source": "AI 이미지: 사용자가 다른 AI 툴로 생성(Claude가 프롬프트 제공, 2026-12-09). 제목·번호·라벨 합성은 jobs/2026-12-07-teuk-vote/feed_grid.py 틀(4:5, 로고 없음). 실존 인물 아님.",
+ "rejected": true
 }

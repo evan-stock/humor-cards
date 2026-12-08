@@ -1,10 +1,11 @@
 {
- "approved": true,
+ "approved": false,
  "format": "carousel",
- "publish_at": "2026-12-09T22:30:00+09:00",
+ "publish_at": "now",
  "files": [
   "out/01.jpg"
  ],
  "caption": "쫄티, 미니스커트에 검스, 워커까지 국룰\n색깔만 흰검회 돌려입는 게 포인트\n홍대 금요일 밤 가면 이 조합 무조건 봄\n주변에 작전룩 입는 친구 태그 ㄱㅋㅋ\n🎨 ㅋㅋ상회 제작 (AI 그림)\n\n#ㅋㅋ상회 #20대 #작전룩 #패션 #공감",
- "source": "AI 이미지: 사용자가 Gemini로 생성(Claude 프롬프트, 벤치 daily_health_focus 단체사진 특 형식). 제목 합성 Pretendard Black 4:5."
+ "source": "AI 이미지: 사용자가 Gemini로 생성(Claude 프롬프트, 벤치 daily_health_focus 단체사진 특 형식). 제목 합성 Pretendard Black 4:5.",
+ "rejected": true
 }

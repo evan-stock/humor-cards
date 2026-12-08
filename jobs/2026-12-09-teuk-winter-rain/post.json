@@ -1,10 +1,11 @@
 {
- "approved": true,
+ "approved": false,
  "format": "carousel",
- "publish_at": "2026-12-09T15:00:00+09:00",
+ "publish_at": "now",
  "files": [
   "out/01.jpg"
  ],
  "caption": "어그 신고 나간 날만 골라서 비 옴\n흰 패딩은 회색 되고 어그는 똥색 됨\n12월에 장마가 말이 되냐고\n오늘 어그 신은 사람 손 ㅋㅋ\n🎨 ㅋㅋ상회 제작 (AI 그림)\n\n#ㅋㅋ상회 #겨울장마 #어그 #출근길 #공감",
- "source": "AI 이미지: 사용자가 Gemini로 생성(Claude 프롬프트, 벤치 daily_health_focus 단체사진 특 형식). 제목 합성 Pretendard Black 4:5."
+ "source": "AI 이미지: 사용자가 Gemini로 생성(Claude 프롬프트, 벤치 daily_health_focus 단체사진 특 형식). 제목 합성 Pretendard Black 4:5.",
+ "rejected": true
 }
