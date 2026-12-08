@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-10-teuk-rain-commute",
+ "channel": "kksanghoe",
+ "account": "@kk.sanghoe",
+ "slot": "morning",
+ "slot_label": "아침",
+ "status": "approved",
+ "created_at": "2026-12-09T01:11:12.690627+09:00",
+ "publish_at": "2026-12-10T09:00:00+09:00",
+ "topic": "검은 롱패딩에 편의점 비닐우산, 바람 한 번에 뒤집힘",
+ "category": "커뮤 유머",
+ "source": "AI 이미지: 사용자가 Gemini로 생성(Claude 프롬프트, 벤치 daily_health_focus 단체사진 특 형식). 제목 합성 Pretendard Black 4:5.",
+ "caption_full": "검은 롱패딩에 편의점 비닐우산, 바람 한 번에 뒤집힘\n패딩은 젖으면 무겁고 우산은 쓰면 춥고\n겨울에 장마 오는 나라 여기밖에 없을 듯\n출근길에 우산 뒤집힌 사람 손 ㅋㅋ\n🎨 ㅋㅋ상회 제작 (AI 그림)\n\n#ㅋㅋ상회 #겨울장마 #출근길 #직장인 #공감",
+ "files": [
+  "jobs/2026-12-10-teuk-rain-commute/out/01.jpg"
+ ],
+ "preview": "",
+ "format": "carousel"
+}
