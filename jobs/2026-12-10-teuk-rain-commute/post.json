@@ -1,0 +1,10 @@
+{
+ "approved": true,
+ "format": "carousel",
+ "publish_at": "2026-12-10T09:00:00+09:00",
+ "files": [
+  "out/01.jpg"
+ ],
+ "caption": "검은 롱패딩에 편의점 비닐우산, 바람 한 번에 뒤집힘\n패딩은 젖으면 무겁고 우산은 쓰면 춥고\n겨울에 장마 오는 나라 여기밖에 없을 듯\n출근길에 우산 뒤집힌 사람 손 ㅋㅋ\n🎨 ㅋㅋ상회 제작 (AI 그림)\n\n#ㅋㅋ상회 #겨울장마 #출근길 #직장인 #공감",
+ "source": "AI 이미지: 사용자가 Gemini로 생성(Claude 프롬프트, 벤치 daily_health_focus 단체사진 특 형식). 제목 합성 Pretendard Black 4:5."
+}
