@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-07-teuk-room",
+ "channel": "kksanghoe",
+ "account": "@kk.sanghoe",
+ "slot": "morning",
+ "slot_label": "아침",
+ "status": "rejected",
+ "created_at": "2026-12-09T00:13:21.405463+09:00",
+ "publish_at": "2026-12-09T00:13:21.611928+09:00",
+ "topic": "암막커튼, 배달용기 탑, 손도 안 댄 운동가방",
+ "category": "커뮤 유머",
+ "source": "AI 생성 이미지: Gemini(gemini-3-pro-image)로 cardnews drafts/gemini_image.json → state/gemini_image/kkt_*. 실존 인물 아님. 상단 검은 제목(Pretendard Black)+사진 한 장, 로고 없음. 정지 이미지 3초 영상(움직임·효과음 없음, 무음 트랙). 참고: daily_health_focus '○○ 특' 형식.",
+ "caption_full": "암막커튼, 배달용기 탑, 손도 안 댄 운동가방\n이거 게으른 게 아니라 지친 거래\n나만 이런 거 아니면 좋아요 눌러주셈\n🎨 ㅋㅋ상회 제작 (AI 그림)\n\n#ㅋㅋ상회 #자취방 #20대 #번아웃 #자취",
+ "files": [
+  "jobs/2026-12-07-teuk-room/out/reel.mp4"
+ ],
+ "preview": "",
+ "format": "reel",
+ "cover": "jobs/2026-12-07-teuk-room/out/cover.jpg"
+}
