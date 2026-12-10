@@ -36,7 +36,10 @@ for pj in glob.glob(os.path.join(ROOT, "jobs", "*", "post.json")):
     if not (post.get("approved") or status == "approved"):
         continue
     t = post.get("publish_at", "now")
-    ts = dt.datetime.now().timestamp() if t == "now" else dt.datetime.fromisoformat(t).timestamp()
+    try:
+        ts = dt.datetime.now().timestamp() if t == "now" else dt.datetime.fromisoformat(t).timestamp()
+    except (TypeError, ValueError):  # 'manual' 등 날짜가 아닌 값은 예약 대상이 아님
+        continue
     if best is None or ts < best[0]:
         best = (ts, jid)
 if best:

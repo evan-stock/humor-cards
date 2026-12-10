@@ -66,10 +66,13 @@ def main():
 
         # 2) post.json·게시 결과 → state/posts
         t = post.get("publish_at", "now")
-        if t == "now":
+        try:  # 'manual' 같은 날짜가 아닌 값이 들어와도 전체 게시가 멈추지 않게(2026-12-07 실패 원인)
+            when = None if t == "now" else dt.datetime.fromisoformat(t)
+        except (TypeError, ValueError):
+            print(f"::warning::{jid}: publish_at '{t}' 는 날짜가 아니어서 'now'처럼 처리")
+            when = None
+        if when is None:
             when = dt.datetime.fromisoformat(pub["published_at"]) if pub and pub.get("published_at") else now
-        else:
-            when = dt.datetime.fromisoformat(t)
         if pub:
             status = "published"
         elif post.get("rejected"):

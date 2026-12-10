@@ -46,7 +46,11 @@ def due(post, now):
     t = post.get("publish_at", "now")
     if t == "now":
         return True
-    return dt.datetime.fromisoformat(t) <= now
+    try:
+        return dt.datetime.fromisoformat(t) <= now
+    except (TypeError, ValueError):  # 'manual' 등 날짜가 아닌 값: 자동 게시하지 않고 건너뜀
+        print(f"::warning::publish_at '{t}' 는 날짜가 아니어서 자동 게시 건너뜀")
+        return False
 
 
 def main():
