@@ -138,10 +138,12 @@ def split_time(i, k):
 ENC = ['-c:v', 'libx264', '-crf', '18', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', '-r', '30', '-an']
 PUNCH = "scale=w='{W}*(1+0.06*max(0\\,1-t/0.12))':h='{VH}*(1+0.06*max(0\\,1-t/0.12))':eval=frame,crop={W}:{VH}"
 
-def kenburns(img_path, nf, out, zin=True):
-    """정지 그림을 천천히 줌인(또는 줌아웃) + 시작 펀치"""
+def kenburns(img_path, nf, out, zin=True, shake=False):
+    """정지 그림을 천천히 줌인(또는 줌아웃). 2026-12-14 사용자: 펀치 빼고 참고 쇼츠처럼 컷 + 천천히 줌만.
+    shake=True: 감정 대목(화난 일러스트)만 참고 쇼츠처럼 살짝 흔들림"""
     z = f"1+0.10*on/{nf}" if zin else f"1.10-0.10*on/{nf}"
-    vf = (f"scale={W * 2}:{VH * 2},zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={nf}:s={W}x{VH}:fps=30,setsar=1," + PUNCH.format(W=W, VH=VH))
+    sx = "+14*sin(on*2.1)" if shake else ""; sy = "+10*cos(on*2.7)" if shake else ""
+    vf = f"scale={W * 2}:{VH * 2},zoompan=z='{z}':x='iw/2-(iw/zoom/2){sx}':y='ih/2-(ih/zoom/2){sy}':d={nf}:s={W}x{VH}:fps=30,setsar=1"
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-i', img_path, '-vf', vf, '-frames:v', str(nf), *ENC, out], check=True)
 
 def meme_canvas(path):
@@ -158,7 +160,7 @@ for i, (sc, caps_rows, _) in enumerate(SC):
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{sc[1]:.2f}', '-i', f'{S}/v01.mp4', '-frames:v', '1', '-vf', vf, fr], check=True)
         kenburns(fr, nf, out, zin=(i % 2 == 0))
     elif kind == 'meme':
-        p = f'{T}/mm{i}.png'; meme_canvas(sc[1]).save(p); kenburns(p, nf, out, zin=True)
+        p = f'{T}/mm{i}.png'; meme_canvas(sc[1]).save(p); kenburns(p, nf, out, zin=True, shake=(i == 6))
     else:
         cardim, boxes = comment_card(sc[1], sc[2]); c2 = cardim.copy(); d2 = ImageDraw.Draw(c2)
         for bx in boxes: d2.rectangle(bx, outline=(235, 30, 30), width=7)
@@ -176,8 +178,21 @@ for i, (sc, caps_rows, _) in enumerate(SC):
         SUBT.append((t + bounds[k], t + bounds[k + 1], rows))
     t += nf / 30
 TOTAL = t
-open(f'{T}/list.txt', 'w').write(''.join(f"file '{c}'\n" for c in clips))
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{T}/list.txt', '-t', f'{TOTAL:.3f}', *ENC, f'{T}/body.mp4'], check=True)
+# 장면 전환: 2026-12-14 사용자 '펀치만 넣으니 영상미 떨어져, 다른 효과 섞어줘' → xfade 여러 종류를 돌아가며(0.2초).
+# 각 장면 끝을 0.2초 늘려(마지막 프레임 고정) 겹치게 해서 내레이션 시각은 그대로 둔다.
+XF = ['slideleft', 'fadewhite', 'zoomin', 'smoothup', 'circleopen', 'hblur', 'slideright', 'wipeleft', 'fadeblack', 'smoothleft']
+XD = 0.2
+ext = []
+for i, c in enumerate(clips):
+    if i == len(clips) - 1: ext.append(c); continue
+    e = f'{T}/x{i:02d}.mp4'
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', c, '-vf', f'tpad=stop_mode=clone:stop_duration={XD + 0.05}', *ENC, e], check=True)
+    ext.append(e)
+fx = ''; last = '0:v'
+for i in range(1, len(ext)):
+    fx += f"[{last}][{i}:v]xfade=transition={XF[(i - 1) % len(XF)]}:duration={XD}:offset={starts[i]:.3f}[v{i}];"; last = f'v{i}'
+fx += f'[{last}]fps=30,format=yuv420p[vo]'
+subprocess.run(['ffmpeg', '-v', 'error', '-y', *sum((['-i', e] for e in ext), []), '-filter_complex', fx, '-map', '[vo]', '-t', f'{TOTAL:.3f}', *ENC, f'{T}/body.mp4'], check=True)
 
 top = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(top).rectangle((0, 0, W, BAND), fill=(8, 8, 10, 255))
 tl = Image.new('RGBA', (W, H), (0, 0, 0, 0))
