@@ -24,8 +24,8 @@ SC = [
     ('clip', 14.6, 2.3, ["정상석 글씨 홈에", "눈을 꾹꾹 채워 넣음"]),
     ('clip', 9.6, 2.2, ["검은 장갑까지 합류"]),
     ('clip', 21.8, 2.3, ["천마산 세 글자", "하얗게 완성"]),
-    ('card', [("곰팡이핀다 균열생긴다 하시는 분들 비오고 눈오는날 꼭 산 타고 올라가서 우산씌워주다 오세요~", "3,788")], 2.8, ["근데 민폐다 균열 생긴다", "욕하는 사람들 등장"], "곰팡이핀다 균열생긴다"),
-    ('card', [("하다하다 돌맘들도 있네", "10,052"), ("이걸 왜 욕함? 돌구멍맘은 처음보네", "3,618")], 2.8, ["그러자 나온 말", "하다하다 돌맘까지"], "하다하다 돌맘들도 있네"),
+    ('card', [("곰팡이핀다 균열생긴다 하시는 분들 비오고 눈오는날 꼭 산 타고 올라가서 우산씌워주다 오세요~", "3,788")], 2.8, ["근데 민폐다 균열 생긴다", "욕하는 사람들 등장"], "곰팡이핀다 균열생긴다", (os.path.join(ROOT, 'jobs', '2026-12-14-cheonma-meme', 'src', 'v13.mp4'), 0.5, ["욕이 쏟아짐"])),
+    ('card', [("하다하다 돌맘들도 있네", "10,052"), ("이걸 왜 욕함? 돌구멍맘은 처음보네", "3,618")], 2.8, ["그러자 나온 말", "하다하다 돌맘까지"], "하다하다 돌맘들도 있네", (os.path.join(ROOT, 'jobs', '2026-12-14-cheonma-meme', 'src', '02.jpg'), 0.55, ["돌한테 엄마가 생김 ㅋㅋㅋ"])),
     ('card', [("검은 장갑이 야물게 잘하네 ㅋㅋ", "16,401"), ("밑에 남양주시도 해주시징", "338")], 2.8, ["정작 1등 댓글은", "검은 장갑 칭찬 ㅋㅋㅋ"], "검은 장갑이 야물게 잘하네 ㅋㅋ"),
     ('clip', 23.0, 2.6, ["민폐다 vs 별거 아니다", "댓글로 싸워주셈"]),
 ]
@@ -122,7 +122,7 @@ SC = [tuple(list(sc[:2]) + [_dur(NAR[i]) + GAP] + list(sc[3:])) for i, sc in enu
 ENC = ['-c:v', 'libx264', '-crf', '18', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', '-r', '30', '-an']
 CROP = 'crop=1080:1480:0:220'
 PUNCH = "scale=w='{W}*(1+0.06*max(0\\,1-t/0.12))':h='{VH}*(1+0.06*max(0\\,1-t/0.12))':eval=frame,crop={W}:{VH}"
-clips, starts = [], []; t = 0.0
+clips, starts = [], []; t = 0.0; SUB = []  # (장면, 밈 시작 시각, 밈 자막)
 for i, sc in enumerate(SC):
     kind, dur = sc[0], sc[2]; out = f'{T}/s{i:02d}.mp4'; nf = round(dur * 30); starts.append(t)
     if kind == 'clip':
@@ -135,8 +135,19 @@ for i, sc in enumerate(SC):
         c2.save(p1)
         # 0.6초 뒤 빨간 네모
         vf = f"[0:v][1:v]overlay=0:0:enable='gte(t,0.6)',fps=30,setsar=1," + PUNCH.format(W=W, VH=VH)
+        meme = sc[5] if len(sc) > 5 else None
+        na = round(nf * meme[1]) if meme else nf
+        oa = f'{T}/s{i:02d}a.mp4' if meme else out
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-t', f'{dur + 0.2:.3f}', '-i', p0, '-loop', '1', '-t', f'{dur + 0.2:.3f}', '-i', p1,
-                        '-filter_complex', vf, '-frames:v', str(nf), *ENC, out], check=True)
+                        '-filter_complex', vf, '-frames:v', str(na), *ENC, oa], check=True)
+        if meme:
+            mp, nb = meme[0], nf - na; ob = f'{T}/s{i:02d}b.mp4'
+            inp = ['-stream_loop', '-1', '-i', mp] if mp.endswith('.mp4') else ['-loop', '1', '-i', mp]
+            mvf = (f'scale={W}:-2:flags=lanczos,pad={W}:{VH}:0:(oh-ih)/2-120:color=0x08080a,fps=30,setsar=1,' + PUNCH.format(W=W, VH=VH))
+            subprocess.run(['ffmpeg', '-v', 'error', '-y', *inp, '-vf', mvf, '-frames:v', str(nb), *ENC, ob], check=True)
+            open(f'{T}/m{i}.txt', 'w').write(f"file '{oa}'\nfile '{ob}'\n")
+            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{T}/m{i}.txt', *ENC, out], check=True)
+            SUB.append((i, (t + na / 30), meme[2]))
     clips.append(out); t += nf / 30
 TOTAL = t; ends = starts[1:] + [TOTAL]
 open(f'{T}/list.txt', 'w').write(''.join(f"file '{c}'\n" for c in clips))
@@ -161,14 +172,21 @@ for i, sc in enumerate(SC):
     im.alpha_composite(cl.transform((W, H), Image.AFFINE, (1, 0.2, -0.2 * yc, 0, 1, 0), Image.BICUBIC))
     p = f'{T}/cap{i}.png'; im.save(p); caps.append(p)
 
+wins = [(0 if i == 0 else starts[i] - 0.02, ends[i] - 0.02) for i in range(len(SC))]
+for i, tm, rows in SUB:
+    im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); lh = 118; y = 1490 - lh * (len(rows) - 1) / 2 + 32
+    cl = Image.new('RGBA', (W, H), (0, 0, 0, 0)); jua_lines(cl, rows, 94, y, lh=lh, maxw=W - 90, shadow=True)
+    yc = y + lh * (len(rows) - 1) / 2 - 94 * 0.35
+    im.alpha_composite(cl.transform((W, H), Image.AFFINE, (1, 0.2, -0.2 * yc, 0, 1, 0), Image.BICUBIC))
+    p = f'{T}/sub{i}.png'; im.save(p); caps.append(p); wins.append((tm - 0.02, ends[i] - 0.02)); wins[i] = (wins[i][0], tm - 0.02)
 inputs = ['-i', f'{T}/body.mp4', '-i', f'{T}/top.png'] + sum((['-i', p] for p in caps), [])
 fc = f'color=c=0x08080a:s={W}x{H}:r=30:d={TOTAL:.3f}[bg];[bg][0:v]overlay=0:{BAND}:shortest=1[s0];[s0][1:v]overlay=0:0[s1]'
 last = 's1'
-for i in range(len(SC)):
-    a = 0 if i == 0 else starts[i] - 0.02; b = ends[i] - 0.02
+for i in range(len(caps)):
+    a, b = wins[i]
     fc += f";[{last}][{i + 2}:v]overlay=0:0:enable='between(t,{a:.3f},{b:.3f})'[c{i}]"; last = f'c{i}'
 fc += f";[{last}]setsar=1,format=yuv420p[vout]"
-n0 = 2 + len(SC)
+n0 = 2 + len(caps)
 sfx_t = [(n, starts[4 + k - 1] if tt is None else tt, db) for k, (n, tt, db) in enumerate(SFXS)]
 ncat = f'{T}/nar.wav'
 parts = sum((['-i', NAR[i]] for i in range(len(SC))), [])
