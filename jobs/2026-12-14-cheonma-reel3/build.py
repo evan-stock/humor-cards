@@ -178,21 +178,27 @@ for i, (sc, caps_rows, _) in enumerate(SC):
         SUBT.append((t + bounds[k], t + bounds[k + 1], rows))
     t += nf / 30
 TOTAL = t
-# 장면 전환: 2026-12-14 사용자 '펀치만 넣으니 영상미 떨어져, 다른 효과 섞어줘' → xfade 여러 종류를 돌아가며(0.2초).
-# 각 장면 끝을 0.2초 늘려(마지막 프레임 고정) 겹치게 해서 내레이션 시각은 그대로 둔다.
-XF = ['slideleft', 'fadewhite', 'zoomin', 'smoothup', 'circleopen', 'hblur', 'slideright', 'wipeleft', 'fadeblack', 'smoothleft']
-XD = 0.2
-ext = []
+# 장면 전환: 참고 쇼츠 원본을 1/30초로 확인(2026-12-14) → 기본은 그냥 컷, 중요한 곳만
+#  'whip' = 들어오는 장면 첫 0.13초 가로 모션 블러로 휙 쓸림, 'wave' = 첫 0.13초 물결 일렁임(흑백 전환 때).
+HEADFX = {1: 'whip', 5: 'wave', 7: 'whip', 9: 'whip'}
+HN = 4
+final = []
 for i, c in enumerate(clips):
-    if i == len(clips) - 1: ext.append(c); continue
-    e = f'{T}/x{i:02d}.mp4'
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', c, '-vf', f'tpad=stop_mode=clone:stop_duration={XD + 0.05}', *ENC, e], check=True)
-    ext.append(e)
-fx = ''; last = '0:v'
-for i in range(1, len(ext)):
-    fx += f"[{last}][{i}:v]xfade=transition={XF[(i - 1) % len(XF)]}:duration={XD}:offset={starts[i]:.3f}[v{i}];"; last = f'v{i}'
-fx += f'[{last}]fps=30,format=yuv420p[vo]'
-subprocess.run(['ffmpeg', '-v', 'error', '-y', *sum((['-i', e] for e in ext), []), '-filter_complex', fx, '-map', '[vo]', '-t', f'{TOTAL:.3f}', *ENC, f'{T}/body.mp4'], check=True)
+    fxn = HEADFX.get(i)
+    if not fxn: final.append(c); continue
+    hd, tl = f'{T}/h{i:02d}.mp4', f'{T}/t{i:02d}.mp4'
+    if fxn == 'whip':
+        hv = "gblur=sigma=55:sigmaV=0.3:steps=3"
+    else:
+        hv = (f"format=rgb24,geq=r='r(X+28*sin(Y/22+N*2.5),Y)':g='g(X+28*sin(Y/22+N*2.5),Y)':b='b(X+28*sin(Y/22+N*2.5),Y)',format=yuv420p")
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', c, '-vf', hv, '-frames:v', str(HN), *ENC, hd], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', c, '-vf', f'select=gte(n\\,{HN}),setpts=N/30/TB', *ENC, tl], check=True)
+    open(f'{T}/hl{i}.txt', 'w').write(f"file '{hd}'\nfile '{tl}'\n")
+    o = f'{T}/fx{i:02d}.mp4'
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{T}/hl{i}.txt', *ENC, o], check=True)
+    final.append(o)
+open(f'{T}/list.txt', 'w').write(''.join(f"file '{c}'\n" for c in final))
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{T}/list.txt', '-t', f'{TOTAL:.3f}', *ENC, f'{T}/body.mp4'], check=True)
 
 top = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(top).rectangle((0, 0, W, BAND), fill=(8, 8, 10, 255))
 tl = Image.new('RGBA', (W, H), (0, 0, 0, 0))
