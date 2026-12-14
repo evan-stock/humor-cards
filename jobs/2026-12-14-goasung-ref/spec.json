@@ -23,7 +23,7 @@
      "type": "image",
      "src": "src/img/goa1.png",
      "fit": "cover",
-     "sfx": "src/sfx/whoosh.mp3"
+     "sfx": "src/sfx/swipe.mp3"
     }
    ],
    "subs": [
@@ -56,7 +56,7 @@
      "type": "image",
      "src": "src/img/goa2.png",
      "fit": "cover",
-     "sfx": "src/sfx/pop.mp3"
+     "sfx": "src/sfx/pop2.mp3"
     }
    ],
    "subs": [
@@ -90,7 +90,7 @@
      "type": "image",
      "src": "src/img/goa3.png",
      "fit": "cover",
-     "sfx": "src/sfx/swish.mp3"
+     "sfx": "src/sfx/swoosh_short.mp3"
     },
     {
      "type": "image",
@@ -137,7 +137,7 @@
      "type": "image",
      "src": "src/img/kim_itv.png",
      "fit": "cover",
-     "sfx": "src/sfx/whoosh.mp3"
+     "sfx": "src/sfx/dudung.mp3"
     },
     {
      "type": "insta",
@@ -175,7 +175,7 @@
      "type": "image",
      "src": "src/img/kim_timeline.png",
      "fit": "cover",
-     "sfx": "src/sfx/slide.mp3"
+     "sfx": "src/sfx/swipe.mp3"
     }
    ],
    "subs": [
@@ -209,7 +209,7 @@
      "src": "src/img/story1.png",
      "fit": "cover",
      "zoom": "in",
-     "sfx": "src/sfx/notif.mp3"
+     "sfx": "src/sfx/keyboard_big.mp3"
     },
     {
      "type": "image",
@@ -217,7 +217,7 @@
      "fit": "cover",
      "at": 2,
      "zoom": "in",
-     "sfx": "src/sfx/pop.mp3"
+     "sfx": "src/sfx/pop2.mp3"
     }
    ],
    "subs": [
@@ -253,7 +253,7 @@
      "fit": "cover",
      "bw": true,
      "fx": "wave",
-     "sfx": "src/sfx/dun.mp3"
+     "sfx": "src/sfx/chills.mp3"
     }
    ],
    "subs": [
@@ -282,7 +282,7 @@
      "cy": 0.38,
      "shake": true,
      "zoom": "in",
-     "sfx": "src/sfx/thud.mp3"
+     "sfx": "src/sfx/boom.mp3"
     }
    ],
    "subs": [
@@ -345,7 +345,7 @@
      "bx": 0,
      "by": 470,
      "sfx_off": 0.1,
-     "sfx": "src/sfx/pop.mp3"
+     "sfx": "src/sfx/pop2.mp3"
     }
    ],
    "subs": [
@@ -372,7 +372,7 @@
      "type": "image",
      "src": "src/img/kim_yt2.png",
      "fit": "cover",
-     "sfx": "src/sfx/swish.mp3"
+     "sfx": "src/sfx/swipe.mp3"
     }
    ],
    "subs": [
