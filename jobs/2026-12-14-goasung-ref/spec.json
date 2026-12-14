@@ -1,0 +1,428 @@
+{
+ "title": [
+  "결혼관에 발끈했다가",
+  "하루 만에 사과한 아나운서"
+ ],
+ "source": "영상: 유튜브 도시여자대피소·수망구·film94, 김수민 SNS",
+ "scenes": [
+  {
+   "tts": "src/tts/t00.mp3",
+   "shots": [
+    {
+     "type": "titlecard",
+     "text": "결혼관에 발끈했다가 하루 만에 사과한 아나운서",
+     "zoom": "none"
+    }
+   ],
+   "subs": []
+  },
+  {
+   "tts": "src/tts/m01.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/goa1.png",
+     "fit": "cover",
+     "sfx": "src/sfx/whoosh.mp3"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "배우 고아성이",
+      "웹예능에서 한 말이"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "화제가 됐는데요"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": [
+    {
+     "src": "src/tts/m02.mp3"
+    },
+    {
+     "src": "src/tts/f02.mp3"
+    }
+   ],
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/goa2.png",
+     "fit": "cover",
+     "sfx": "src/sfx/pop.mp3"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "결혼에 대해",
+      "이렇게 말했는데요"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"저는 인생의 목표가",
+      "결혼인 사람이랑은\""
+     ],
+     "style": "quote"
+    },
+    {
+     "lines": [
+      "\"친한 친구가",
+      "될 수 없는 것 같아요\""
+     ],
+     "style": "quote"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m03.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/goa3.png",
+     "fit": "cover",
+     "sfx": "src/sfx/swish.mp3"
+    },
+    {
+     "type": "image",
+     "src": "src/img/goa4.png",
+     "fit": "cover",
+     "at": 2,
+     "sfx": "src/sfx/camera.mp3"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "결혼은 인생의",
+      "4분의 1쯤 일어나는"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "이벤트일 뿐인데"
+     ],
+     "style": "hl"
+    },
+    {
+     "lines": [
+      "그게 끝인 것처럼",
+      "여기는 사람과는"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "깊은 얘기가",
+      "안 나온다는 거죠"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m04.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/kim_itv.png",
+     "fit": "cover",
+     "sfx": "src/sfx/whoosh.mp3"
+    },
+    {
+     "type": "insta",
+     "sfx": "src/sfx/swoosh_short.mp3",
+     "at": 2
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "그런데 이 영상을"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "김수민 전",
+      "SBS 아나운서가"
+     ],
+     "style": "hl"
+    },
+    {
+     "lines": [
+      "인스타 스토리에",
+      "올렸는데요"
+     ],
+     "style": "narr"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m05.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/kim_timeline.png",
+     "fit": "cover",
+     "sfx": "src/sfx/slide.mp3"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "만 25세에 결혼해서"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "아이 둘을 키우고 있는",
+      "엄마인데요"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": [
+    {
+     "src": "src/tts/m06.mp3"
+    },
+    {
+     "src": "src/tts/f06.mp3"
+    }
+   ],
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/story1.png",
+     "fit": "cover",
+     "zoom": "in",
+     "sfx": "src/sfx/notif.mp3"
+    },
+    {
+     "type": "image",
+     "src": "src/img/story2.png",
+     "fit": "cover",
+     "at": 2,
+     "zoom": "in",
+     "sfx": "src/sfx/pop.mp3"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "스토리엔",
+      "이렇게 적었다는데요"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"이른 결혼이라는 선택만으로",
+      "자격미달인 것이지\""
+     ],
+     "style": "quote"
+    },
+    {
+     "lines": [
+      "\"오히려 결혼 시기 질투하는",
+      "친구도 사회에는 참 많습니당\""
+     ],
+     "style": "quote"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m07.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/goa2.png",
+     "fit": "cover",
+     "bw": true,
+     "fx": "wave",
+     "sfx": "src/sfx/dun.mp3"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "이게 고아성을",
+      "저격한 거라는"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "해석이 퍼지면서"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m08.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/angry_woman.png",
+     "fit": "cover",
+     "cy": 0.38,
+     "shake": true,
+     "zoom": "in",
+     "sfx": "src/sfx/thud.mp3"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "맥락을 잘못 이해했다는",
+      "비판까지 쏟아졌는데요"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": [
+    {
+     "src": "src/tts/m09.mp3"
+    },
+    {
+     "src": "src/tts/f09.mp3"
+    }
+   ],
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/pepe_meh.jpg",
+     "fit": "contain",
+     "sfx": "src/sfx/huh.mp3"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "누리꾼들 반응은"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"왜 혼자 긁혀서",
+      "저격하냐\""
+     ],
+     "style": "cmt"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "src/sfx/ding.mp3",
+     "at_sub": 1
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m10.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/kim_yt1.png",
+     "fit": "cover",
+     "bubble": "절대 누군가를\n겨냥한 것이 아닙니다",
+     "bx": 0,
+     "by": 470,
+     "sfx_off": 0.1,
+     "sfx": "src/sfx/pop.mp3"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "결국 김수민은",
+      "하루 만에"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "절대 누군가를",
+      "겨냥한 게 아니라며"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m11.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/kim_yt2.png",
+     "fit": "cover",
+     "sfx": "src/sfx/swish.mp3"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "배우분께 직접"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "사과드리겠다고",
+      "밝혔는데요"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m12.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/clap_girl.png",
+     "fit": "contain",
+     "sfx": "src/sfx/tada.mp3"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "여러분은 어때요?"
+     ],
+     "style": "white"
+    },
+    {
+     "lines": [
+      "결혼이 목표인 친구랑",
+      "깊은 대화"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "된다 vs 안 된다"
+     ],
+     "style": "hl"
+    }
+   ]
+  }
+ ],
+ "cover_t": 4.0
+}
