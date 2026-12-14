@@ -303,8 +303,7 @@
      ],
      "hl": "검은 장갑이 야물게 잘하네",
      "fx": "whip",
-     "sfx": "src/sfx/swish.mp3",
-     "sfx2": null
+     "sfx": "src/sfx/swish.mp3"
     }
    ],
    "subs": [
@@ -320,6 +319,12 @@
       "야물게 잘하네 ㅋㅋ\""
      ],
      "style": "cmt"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "src/sfx/ding.mp3",
+     "at_sub": 1
     }
    ]
   },

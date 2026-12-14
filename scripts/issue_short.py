@@ -201,6 +201,8 @@ def main(spec_path):
             if sh.get('fx'): out = head_fx(out, sh['fx'], tmp, key)
             clips.append(out)
             if sh.get('sfx'): sfx.append((os.path.join(job, sh['sfx']), t + round(sb[k] * 30) / 30 + sh.get('sfx_off', 0), sh.get('sfx_db', -9)))
+        for e in sc.get('sfx', []):  # 장면 안 특정 자막이 뜰 때 효과음: {"src", "at_sub": 자막 번호, "db"}
+            sfx.append((os.path.join(job, e['src']), t + bounds[e.get('at_sub', 0)] + e.get('off', 0), e.get('db', -9)))
         t += nf / 30
     total = t
     open(f'{tmp}/list.txt', 'w').write(''.join(f"file '{c}'\n" for c in clips))
