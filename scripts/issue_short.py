@@ -226,7 +226,7 @@ def main(spec_path):
     run('ffmpeg', '-v', 'error', '-y', *ins, *ains, '-filter_complex', fc, '-map', '[vout]', '-map', '[aout]', '-t', f'{total:.3f}',
         '-c:v', 'libx264', '-crf', '19', '-preset', 'veryfast', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out)
     # 커버 = 첫 장면 프레임
-    run('ffmpeg', '-v', 'error', '-y', '-ss', '0.5', '-i', out, '-frames:v', '1', '-q:v', '2', f'{job}/out/cover.jpg')
+    run('ffmpeg', '-v', 'error', '-y', '-ss', str(spec.get('cover_t', 0.5)), '-i', out, '-frames:v', '1', '-q:v', '2', f'{job}/out/cover.jpg')
     print('ok', round(total, 2), 'scenes', len(spec['scenes']), 'subs', len(subs))
 
 
