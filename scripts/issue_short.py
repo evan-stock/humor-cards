@@ -185,7 +185,7 @@ def scene_audio(tts, job, tmp, i, part_gap=0.12):
 def main(spec_path):
     job = os.path.dirname(os.path.abspath(spec_path)); spec = json.load(open(spec_path))
     tmp = f"/tmp/issue_short/{os.path.basename(job)}"; os.makedirs(tmp, exist_ok=True); os.makedirs(f'{job}/out', exist_ok=True)
-    gap = spec.get('gap', 0.06); clips, subs, nars, t = [], [], [], 0.0
+    gap = spec.get('gap', 0.06); clips, subs, nars, sfx, t = [], [], [], [], 0.0
     for i, sc in enumerate(spec['scenes']):
         nar, words = scene_audio(sc['tts'], job, tmp, i); d = dur(nar) + gap; nf = round(d * 30); nars.append((nar, nf / 30))
         cuts = split_times(words, sc['subs'], d)
@@ -200,6 +200,7 @@ def main(spec_path):
             kenburns(img, n, out, sh.get('zoom', 'in' if (i + k) % 2 == 0 else 'out'), sh.get('shake', False))
             if sh.get('fx'): out = head_fx(out, sh['fx'], tmp, key)
             clips.append(out)
+            if sh.get('sfx'): sfx.append((os.path.join(job, sh['sfx']), t + round(sb[k] * 30) / 30 + sh.get('sfx_off', 0), sh.get('sfx_db', -9)))
         t += nf / 30
     total = t
     open(f'{tmp}/list.txt', 'w').write(''.join(f"file '{c}'\n" for c in clips))
@@ -217,11 +218,20 @@ def main(spec_path):
     na = len(caps) + 2; ains = sum((['-i', n] for n, _ in nars), [])
     fc += ';' + ''.join(f'[{na + i}:a]aresample=44100,aformat=channel_layouts=stereo,apad,atrim=0:{L:.4f}[n{i}];' for i, (_, L) in enumerate(nars))
     fc += ''.join(f'[n{i}]' for i in range(len(nars))) + f'concat=n={len(nars)}:v=0:a=1[nar]'
+    # 효과음: 사진이 바뀌는 순간(shot 'sfx'), 내레이션보다 -9dB 안팎
+    if sfx:
+        n0 = na + len(nars) + (1 if spec.get('bgm') else 0)
+        for k, (f, at, db) in enumerate(sfx):
+            ains += ['-i', f]; ms = max(0, int(at * 1000))
+            fc += f';[{n0 + k}:a]aresample=44100,aformat=channel_layouts=stereo,adelay={ms}|{ms},volume={db}dB[x{k}]'
+        fc += ';[nar]' + ''.join(f'[x{k}]' for k in range(len(sfx))) + f'amix=inputs={1 + len(sfx)}:normalize=0:duration=first[nar2]'
+        fc = fc  # 아래에서 nar2 사용
+    nar_lbl = 'nar2' if sfx else 'nar'
     if spec.get('bgm'):
         ains += ['-stream_loop', '-1', '-i', os.path.join(job, spec['bgm'])]
-        fc += f";[{na + len(nars)}:a]volume={spec.get('bgm_vol', 0.12)},atrim=0:{total:.3f}[bg];[nar][bg]amix=inputs=2:normalize=0,alimiter=limit=0.95[aout]"
+        fc += f";[{na + len(nars)}:a]volume={spec.get('bgm_vol', 0.12)},atrim=0:{total:.3f}[bg];[{nar_lbl}][bg]amix=inputs=2:normalize=0,alimiter=limit=0.95[aout]"
     else:
-        fc += ';[nar]anull[aout]'
+        fc += f';[{nar_lbl}]alimiter=limit=0.95[aout]'
     out = f'{job}/out/reel.mp4'
     run('ffmpeg', '-v', 'error', '-y', *ins, *ains, '-filter_complex', fc, '-map', '[vout]', '-map', '[aout]', '-t', f'{total:.3f}',
         '-c:v', 'libx264', '-crf', '19', '-preset', 'veryfast', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out)

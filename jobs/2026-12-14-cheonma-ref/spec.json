@@ -46,7 +46,8 @@
    "tts": "src/tts/m02.mp3",
    "shots": [
     {
-     "type": "insta"
+     "type": "insta",
+     "sfx": "src/sfx/swoosh_short.mp3"
     },
     {
      "type": "still",
@@ -81,7 +82,9 @@
      "cy": 0.4,
      "bubble": "천마산에 눈 좀\n넣어드렸습니다ㅋㅋㅋ",
      "bx": 70,
-     "by": 230
+     "by": 230,
+     "sfx": "src/sfx/pop.mp3",
+     "sfx_off": 0.1
     }
    ],
    "subs": [
@@ -189,7 +192,8 @@
      "fit": "cover",
      "cy": 0.38,
      "shake": true,
-     "zoom": "in"
+     "zoom": "in",
+     "sfx": "src/sfx/thud.mp3"
     }
    ],
    "subs": [
@@ -226,13 +230,16 @@
       ]
      ],
      "hl": "하다하다 돌맘들도 있네",
-     "fx": "whip"
+     "fx": "whip",
+     "sfx": "src/sfx/swish.mp3"
     },
     {
      "type": "image",
      "src": "src/img/laugh_woman.png",
      "fit": "contain",
-     "at": 1
+     "at": 1,
+     "sfx": "src/sfx/laugh.mp3",
+     "sfx_db": -12
     }
    ],
    "subs": [
@@ -257,7 +264,8 @@
     {
      "type": "image",
      "src": "src/img/pepe_meh.jpg",
-     "fit": "contain"
+     "fit": "contain",
+     "sfx": "src/sfx/huh.mp3"
     }
    ],
    "subs": [
@@ -294,7 +302,9 @@
       ]
      ],
      "hl": "검은 장갑이 야물게 잘하네",
-     "fx": "whip"
+     "fx": "whip",
+     "sfx": "src/sfx/swish.mp3",
+     "sfx2": null
     }
    ],
    "subs": [
@@ -319,7 +329,8 @@
     {
      "type": "image",
      "src": "src/img/clap_girl.png",
-     "fit": "contain"
+     "fit": "contain",
+     "sfx": "src/sfx/tada.mp3"
     }
    ],
    "subs": [
