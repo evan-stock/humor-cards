@@ -1,40 +1,341 @@
 {
- "title": ["산 정상석에 눈칠했다고", "욕먹고 있는 등산객"],
+ "title": [
+  "산 정상석에 눈칠했다고",
+  "욕먹고 있는 등산객"
+ ],
  "source": "영상: 인스타 tae___nii",
  "scenes": [
-  {"tts": "src/tts/m01.mp3",
-   "shots": [{"type": "still", "src": "src/v01.mp4", "t": 0.3, "cy": 0.33}],
-   "subs": [{"lines": ["눈 쌓인", "천마산 정상에서"], "style": "narr"}, {"lines": ["찍힌 영상 하나가"], "style": "narr"}]},
-  {"tts": "src/tts/m02.mp3",
-   "shots": [{"type": "insta"}, {"type": "still", "src": "src/v01.mp4", "t": 2.3, "cy": 0.3, "at": 1}],
-   "subs": [{"lines": ["좋아요 8만 개 넘기며"], "style": "narr"}, {"lines": ["난리가 났는데요"], "style": "hl"}]},
-  {"tts": "src/tts/m03.mp3",
-   "shots": [{"type": "still", "src": "src/v01.mp4", "t": 5.3, "cy": 0.4, "bubble": "천마산에 눈 좀\n넣어드렸습니다ㅋㅋㅋ", "bx": 70, "by": 230}],
-   "subs": [{"lines": ["정상석에 새겨진"], "style": "narr"}, {"lines": ["천마산 세 글자 홈에"], "style": "narr"}]},
-  {"tts": "src/tts/m04.mp3",
-   "shots": [{"type": "still", "src": "src/v01.mp4", "t": 11.3, "cy": 0.42}],
-   "subs": [{"lines": ["눈을 꾹꾹", "채워 넣은 거죠"], "style": "hl"}]},
-  {"tts": "src/tts/m05.mp3",
-   "shots": [{"type": "still", "src": "src/v01.mp4", "t": 20.3, "cy": 0.42}, {"type": "still", "src": "src/v01.mp4", "t": 33.0, "cy": 0.38, "at": 1}],
-   "subs": [{"lines": ["검은 장갑까지", "합류해서"], "style": "narr"}, {"lines": ["하얗게 완성하자"], "style": "narr"}]},
-  {"tts": "src/tts/m06.mp3",
-   "shots": [{"type": "still", "src": "src/v01.mp4", "t": 27.3, "cy": 0.38, "bw": true, "fx": "wave"}],
-   "subs": [{"lines": ["일부에선", "\"곰팡이 핀다\""], "style": "cmt"}, {"lines": ["\"균열 생긴다\"며"], "style": "cmt"}]},
-  {"tts": "src/tts/m07.mp3",
-   "shots": [{"type": "image", "src": "src/img/angry_woman.png", "fit": "cover", "cy": 0.38, "shake": true, "zoom": "in"}],
-   "subs": [{"lines": ["민폐라는 소리까지", "나왔는데"], "style": "hl"}]},
-  {"tts": "src/tts/m08.mp3",
-   "shots": [{"type": "comments", "items": [["하다하다 돌맘들도 있네", "10,052"], ["이걸 왜 욕함? 돌구멍맘은 처음보네", "3,618"]], "hl": "하다하다 돌맘들도 있네", "fx": "whip"},
-             {"type": "image", "src": "src/img/laugh_woman.png", "fit": "contain", "at": 1}],
-   "subs": [{"lines": ["정작 반응은"], "style": "narr"}, {"lines": ["\"하다하다", "돌맘들도 있네\""], "style": "quote"}]},
-  {"tts": "src/tts/m09.mp3",
-   "shots": [{"type": "image", "src": "src/img/pepe_meh.jpg", "fit": "contain"}],
-   "subs": [{"lines": ["눈은 어차피", "녹는 건데 말이죠"], "style": "narr"}]},
-  {"tts": "src/tts/m10.mp3",
-   "shots": [{"type": "comments", "items": [["검은 장갑이 야물게 잘하네 ㅋㅋ", "16,401"], ["밑에 남양주시도 해주시징", "338"]], "hl": "검은 장갑이 야물게 잘하네", "fx": "whip"}],
-   "subs": [{"lines": ["1등 댓글은"], "style": "narr"}, {"lines": ["\"검은 장갑이", "야물게 잘하네 ㅋㅋ\""], "style": "quote"}]},
-  {"tts": "src/tts/m11.mp3",
-   "shots": [{"type": "image", "src": "src/img/clap_girl.png", "fit": "contain"}],
-   "subs": [{"lines": ["여러분은 어때요?"], "style": "white"}, {"lines": ["민폐다 vs 별거 아니다"], "style": "hl"}]}
+  {
+   "tts": "src/tts/t00.mp3",
+   "shots": [
+    {
+     "type": "titlecard",
+     "text": "산 정상석에 눈칠했다고 욕먹고 있는 등산객",
+     "zoom": "none"
+    }
+   ],
+   "subs": []
+  },
+  {
+   "tts": "src/tts/m01.mp3",
+   "shots": [
+    {
+     "type": "still",
+     "src": "src/v01.mp4",
+     "t": 0.3,
+     "cy": 0.33
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "눈 쌓인",
+      "천마산 정상에서"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "찍힌 영상 하나가"
+     ],
+     "style": "narr"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m02.mp3",
+   "shots": [
+    {
+     "type": "insta"
+    },
+    {
+     "type": "still",
+     "src": "src/v01.mp4",
+     "t": 2.3,
+     "cy": 0.3,
+     "at": 1
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "좋아요 8만 개 넘기며"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "난리가 났는데요"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m03.mp3",
+   "shots": [
+    {
+     "type": "still",
+     "src": "src/v01.mp4",
+     "t": 5.3,
+     "cy": 0.4,
+     "bubble": "천마산에 눈 좀\n넣어드렸습니다ㅋㅋㅋ",
+     "bx": 70,
+     "by": 230
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "정상석에 새겨진"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "천마산 세 글자 홈에"
+     ],
+     "style": "narr"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m04.mp3",
+   "shots": [
+    {
+     "type": "still",
+     "src": "src/v01.mp4",
+     "t": 11.3,
+     "cy": 0.42
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "눈을 꾹꾹",
+      "채워 넣은 거죠"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m05.mp3",
+   "shots": [
+    {
+     "type": "still",
+     "src": "src/v01.mp4",
+     "t": 20.3,
+     "cy": 0.42
+    },
+    {
+     "type": "still",
+     "src": "src/v01.mp4",
+     "t": 33.0,
+     "cy": 0.38,
+     "at": 1
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "검은 장갑까지",
+      "합류해서"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "하얗게 완성하자"
+     ],
+     "style": "narr"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m06.mp3",
+   "shots": [
+    {
+     "type": "still",
+     "src": "src/v01.mp4",
+     "t": 27.3,
+     "cy": 0.38,
+     "bw": true,
+     "fx": "wave"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "일부에선",
+      "\"곰팡이 핀다\""
+     ],
+     "style": "cmt"
+    },
+    {
+     "lines": [
+      "\"균열 생긴다\"며"
+     ],
+     "style": "cmt"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m07.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/angry_woman.png",
+     "fit": "cover",
+     "cy": 0.38,
+     "shake": true,
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "민폐라는 소리까지",
+      "나왔는데"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": [
+    {
+     "src": "src/tts/m08.mp3",
+     "upto": "반응은"
+    },
+    {
+     "src": "src/tts/f08.mp3"
+    }
+   ],
+   "shots": [
+    {
+     "type": "comments",
+     "items": [
+      [
+       "하다하다 돌맘들도 있네",
+       "10,052"
+      ],
+      [
+       "이걸 왜 욕함? 돌구멍맘은 처음보네",
+       "3,618"
+      ]
+     ],
+     "hl": "하다하다 돌맘들도 있네",
+     "fx": "whip"
+    },
+    {
+     "type": "image",
+     "src": "src/img/laugh_woman.png",
+     "fit": "contain",
+     "at": 1
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "정작 반응은"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"하다하다",
+      "돌맘들도 있네 ㅋㅋㅋ\""
+     ],
+     "style": "cmt"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m09.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/pepe_meh.jpg",
+     "fit": "contain"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "눈은 어차피",
+      "녹는 건데 말이죠"
+     ],
+     "style": "narr"
+    }
+   ]
+  },
+  {
+   "tts": [
+    {
+     "src": "src/tts/m10.mp3",
+     "upto": "댓글은"
+    },
+    {
+     "src": "src/tts/f10.mp3"
+    }
+   ],
+   "shots": [
+    {
+     "type": "comments",
+     "items": [
+      [
+       "검은 장갑이 야물게 잘하네 ㅋㅋ",
+       "16,401"
+      ],
+      [
+       "밑에 남양주시도 해주시징",
+       "338"
+      ]
+     ],
+     "hl": "검은 장갑이 야물게 잘하네",
+     "fx": "whip"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "1등 댓글은"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"검은 장갑이",
+      "야물게 잘하네 ㅋㅋ\""
+     ],
+     "style": "cmt"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m11.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/clap_girl.png",
+     "fit": "contain"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "여러분은 어때요?"
+     ],
+     "style": "white"
+    },
+    {
+     "lines": [
+      "민폐다 vs 별거 아니다"
+     ],
+     "style": "hl"
+    }
+   ]
+  }
  ]
 }

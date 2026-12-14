@@ -105,6 +105,10 @@ def shot_image(sh, job, tmp, key):
         im = comments(sh['items'], sh.get('hl'))
     elif k == 'insta':
         im = insta_logo()
+    elif k == 'titlecard':  # 참고 쇼츠 첫 2초: 검은 칸 가운데 회색 띠에 제목 한 줄
+        im = Image.new('RGB', (W, BOX_H), (0, 0, 0)); d = ImageDraw.Draw(im)
+        d.rectangle((0, BOX_H // 2 - 70, W, BOX_H // 2 + 70), fill=(52, 52, 52))
+        d.text((W / 2, BOX_H / 2), sh['text'], font=fit_font(PM, [sh['text']], 44, 980, d), fill=(235, 235, 235), anchor='mm')
     else:
         raise ValueError(k)
     if sh.get('bw'): im = ImageOps.grayscale(im).convert('RGB'); im = Image.eval(im, lambda v: max(0, min(255, int((v - 128) * 1.15 + 128))))
@@ -158,13 +162,32 @@ def split_times(words, subs, total):
     return out
 
 
+def scene_audio(tts, job, tmp, i, part_gap=0.12):
+    """tts = 파일 경로 하나, 또는 [{"src": 경로, "upto": "단어"(그 단어까지만 자름)}, ...] 목록(남자 내레이션 + 여자 댓글 읽기처럼 이어 붙일 때).
+    돌려주는 것: 장면 소리 wav, 장면 기준 단어 시각 목록"""
+    parts = [{'src': tts}] if isinstance(tts, str) else tts
+    files, words, off = [], [], 0.0
+    for k, pt in enumerate(parts):
+        src = os.path.join(job, pt['src']); wj = src[:-4] + '.json'; ws = json.load(open(wj)) if os.path.exists(wj) else []
+        end = dur(src)
+        if pt.get('upto'):
+            hit = [w for w in ws if pt['upto'] in w['text']]
+            end = hit[0]['end'] + 0.05 if hit else end; ws = [w for w in ws if w['end'] <= end + 0.01]
+        o = f'{tmp}/a{i:02d}_{k}.wav'
+        run('ffmpeg', '-v', 'error', '-y', '-i', src, '-t', f'{end:.3f}', '-af', f'aresample=44100,aformat=channel_layouts=stereo,apad=pad_dur={part_gap if k < len(parts) - 1 else 0}', o)
+        words += [{**w, 'start': w['start'] + off, 'end': w['end'] + off} for w in ws]; off += dur(o); files.append(o)
+    if len(files) == 1 and isinstance(tts, str): return os.path.join(job, tts), words
+    out = f'{tmp}/a{i:02d}.wav'
+    run('ffmpeg', '-v', 'error', '-y', *sum((['-i', f] for f in files), []), '-filter_complex', ''.join(f'[{k}:a]' for k in range(len(files))) + f'concat=n={len(files)}:v=0:a=1', out)
+    return out, words
+
+
 def main(spec_path):
     job = os.path.dirname(os.path.abspath(spec_path)); spec = json.load(open(spec_path))
     tmp = f"/tmp/issue_short/{os.path.basename(job)}"; os.makedirs(tmp, exist_ok=True); os.makedirs(f'{job}/out', exist_ok=True)
     gap = spec.get('gap', 0.06); clips, subs, nars, t = [], [], [], 0.0
     for i, sc in enumerate(spec['scenes']):
-        nar = os.path.join(job, sc['tts']); d = dur(nar) + gap; nf = round(d * 30); nars.append((nar, nf / 30))
-        wj = nar[:-4] + '.json'; words = json.load(open(wj)) if os.path.exists(wj) else []
+        nar, words = scene_audio(sc['tts'], job, tmp, i); d = dur(nar) + gap; nf = round(d * 30); nars.append((nar, nf / 30))
         cuts = split_times(words, sc['subs'], d)
         bounds = [0.0] + cuts + [nf / 30]
         for k, s in enumerate(sc['subs']): subs.append((t + bounds[k], t + bounds[k + 1], s))
