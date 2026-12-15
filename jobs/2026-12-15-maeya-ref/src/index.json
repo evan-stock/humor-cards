@@ -1,0 +1,32 @@
+[
+ {
+  "no": 1,
+  "file": "src/01.jpg",
+  "url": "https://media.nationthailand.com/uploads/images/md/2026/12/3P6P4pMddLIAt2OOTDGN.webp",
+  "size": [
+   1300,
+   731
+  ],
+  "format": "webp"
+ },
+ {
+  "no": 2,
+  "file": "src/02.jpg",
+  "url": "https://media.nationthailand.com/uploads/images/contents/w1024/2026/12/NS0qkldgXyfParOCR378.webp",
+  "size": [
+   706,
+   1024
+  ],
+  "format": "webp"
+ },
+ {
+  "no": 3,
+  "file": "src/03.jpg",
+  "url": "https://d33tk5b80rpokn.cloudfront.net/images/maeya-sunsun-destaca-en-miss-grand-international-por-su-naturalidad-20261209-065837_20261209_065837.webp",
+  "size": [
+   1200,
+   648
+  ],
+  "format": "webp"
+ }
+]
