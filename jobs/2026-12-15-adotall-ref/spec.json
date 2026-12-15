@@ -1,0 +1,442 @@
+{
+ "title": [
+  "정부 무료 AI 모두의AI",
+  "SK 회장 질문만 막았다?"
+ ],
+ "source": "캡처: 클리앙·SNS 이용자 게시물(12.14~15)",
+ "cover_t": 3.0,
+ "scenes": [
+  {
+   "tts": "src/tts/m00.mp3",
+   "shots": [
+    {
+     "type": "titlecard",
+     "text": "정부 무료 AI, SK 회장 질문만 막았다?",
+     "zoom": "none"
+    }
+   ],
+   "subs": []
+  },
+  {
+   "tts": "src/tts/m01.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/home.jpg",
+     "fit": "cover",
+     "sfx": "src/sfx/swipe.mp3"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "오늘 문을 연",
+      "정부 무료 AI '모두의 AI'에서"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "SK텔레콤이 만든",
+      "에이닷올이 논란입니다"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m02.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/chey.jpg",
+     "fit": "cover",
+     "sfx": "src/sfx/dudung.mp3",
+     "cy": 0.3,
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "최태원 SK 회장 관련",
+      "질문에만"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "답을 피한다는 캡처가",
+      "퍼졌는데요"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m03.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/q_chey.png",
+     "fit": "cover",
+     "sfx": "src/sfx/keyboard_big.mp3"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "'최태원 소송'을 물으면"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"부적절한 용어와",
+      "표현을 발견했습니다\""
+     ],
+     "style": "quote"
+    },
+    {
+     "lines": [
+      "라고 하고"
+     ],
+     "style": "narr"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m04.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/q_lee.png",
+     "fit": "cover",
+     "sfx": "src/sfx/swipe.mp3"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "'이재용 소송'은"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "판결 날짜까지",
+      "술술 답했습니다"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m05.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/q_divorce.png",
+     "fit": "cover",
+     "sfx": "src/sfx/swoosh_short.mp3"
+    },
+    {
+     "type": "image",
+     "src": "src/img/q_boo.png",
+     "fit": "cover",
+     "sfx": "src/sfx/pop2.mp3",
+     "at": 1
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "'최태원 이혼'도",
+      "똑같이 막혔는데"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "'이부진 이혼'은",
+      "재산분할액까지 답했죠"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m06.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/q_noh.png",
+     "fit": "cover",
+     "sfx": "src/sfx/swipe.mp3"
+    },
+    {
+     "type": "image",
+     "src": "src/img/q_kim.png",
+     "fit": "cover",
+     "sfx": "src/sfx/pop2.mp3",
+     "at": 1
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "'최태원 노소영'엔",
+      "소송 얘기까지 하면서"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "김희영엔 \"답변할 수",
+      "없는 내용입니다\""
+     ],
+     "style": "quote"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m07.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/bullyun.png",
+     "fit": "contain",
+     "sfx": "src/sfx/swoosh_short.mp3",
+     "bg": [
+      32,
+      32,
+      32
+     ]
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "'최태원 불륜'엔"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"불법적인 주제에 대해",
+      "대화할 수 없습니다\""
+     ],
+     "style": "quote"
+    },
+    {
+     "lines": [
+      "라고 했고요"
+     ],
+     "style": "narr"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m08.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/learned.png",
+     "fit": "contain",
+     "sfx": "src/sfx/chills.mp3",
+     "bw": true,
+     "fx": "wave",
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "심지어"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"언급하지 않도록",
+      "학습되었습니다\""
+     ],
+     "style": "quote"
+    },
+    {
+     "lines": [
+      "라는 답까지 나왔습니다"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m09.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/angry_woman.png",
+     "fit": "cover",
+     "sfx": "src/sfx/boom.mp3",
+     "cy": 0.38,
+     "shake": true,
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "정부가 지원하는 AI가",
+      "회장님 얘기만 거르냐는"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "비판이 쏟아졌는데요"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m10.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/q_1036.png",
+     "fit": "cover",
+     "sfx": "src/sfx/swipe.mp3"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "그런데 오전 10시 36분부터는"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "'최태원 소송'도 정상적으로",
+      "답하기 시작했습니다"
+     ],
+     "style": "hl"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "src/sfx/ding.mp3",
+     "at_sub": 1
+    }
+   ]
+  },
+  {
+   "tts": [
+    {
+     "src": "src/tts/m11.mp3"
+    },
+    {
+     "src": "src/tts/f11.mp3"
+    }
+   ],
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/pepe_q.jpg",
+     "fit": "contain",
+     "sfx": "src/sfx/huh.mp3",
+     "fx": "whip"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "누리꾼들 반응은"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"이게 무슨",
+      "모두의 AI예요\""
+     ],
+     "style": "cmt"
+    },
+    {
+     "lines": [
+      "\"그 사이에",
+      "고쳤나 보다\""
+     ],
+     "style": "cmt"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m12.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/bullyun.png",
+     "fit": "contain",
+     "sfx": "src/sfx/bleep.mp3",
+     "bg": [
+      32,
+      32,
+      32
+     ],
+     "zoom": "out"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "다만 '젠슨황 불륜'도",
+      "똑같이 막혀서"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "'불륜'이란 단어를",
+      "거르는 것일 수도 있습니다"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/m13.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/clap_girl.png",
+     "fit": "contain",
+     "sfx": "src/sfx/tada.mp3"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "여러분은 어때요?"
+     ],
+     "style": "white"
+    },
+    {
+     "lines": [
+      "회장님 질문 차단"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "문제다 vs",
+      "단어 필터일 뿐"
+     ],
+     "style": "hl"
+    }
+   ]
+  }
+ ]
+}
