@@ -32,7 +32,8 @@
      "src": "src/frames/d_82.jpg",
      "fit": "cover",
      "at": 1,
-     "sfx": "src/sfx/swoosh_short.mp3"
+     "sfx": "src/sfx/snap.mp3",
+     "sfx_db": -8
     }
    ],
    "subs": [
@@ -135,7 +136,8 @@
      "type": "image",
      "src": "src/frames/h_36.jpg",
      "fit": "cover",
-     "sfx": "src/sfx/swipe.mp3"
+     "sfx": "src/sfx/snap.mp3",
+     "sfx_db": -8
     },
     {
      "type": "image",
@@ -261,8 +263,9 @@
      "type": "image",
      "src": "src/frames/d_93.jpg",
      "fit": "cover",
-     "sfx": "src/sfx/sparkle.mp3",
-     "zoom": "in"
+     "sfx": "src/sfx/snap.mp3",
+     "zoom": "in",
+     "sfx_db": -8
     }
    ],
    "subs": [
@@ -395,8 +398,9 @@
      "type": "image",
      "src": "src/frames/d_78.jpg",
      "fit": "cover",
-     "sfx": "src/sfx/swoosh_short.mp3",
-     "zoom": "in"
+     "sfx": "src/sfx/snap.mp3",
+     "zoom": "in",
+     "sfx_db": -8
     },
     {
      "type": "image",

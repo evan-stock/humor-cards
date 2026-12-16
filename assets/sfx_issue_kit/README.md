@@ -24,3 +24,5 @@
 | keyboard_big | 키보드 큰 | 사물·글 |
 
 선택 페이지: https://claude.ai/artifact/UrerHDqFEJF7bGhZdMwbiw
+
+- snap.mp3: 손가락 딱 + 짧은 울림(Epidemic Sound "Musical, Percussion, Finger Snap, Huge Reverb" 꼬리 1.1초로 자름). 2026-12-16 사용자: 장면 전환에 일부 섞어 쓴다(전부 아님).
