@@ -217,7 +217,7 @@
    "shots": [
     {
      "type": "image",
-     "src": "src/frames/d_42.5.jpg",
+     "src": "src/frames/d_63.jpg",
      "fit": "cover",
      "bw": true,
      "fx": "wave",
