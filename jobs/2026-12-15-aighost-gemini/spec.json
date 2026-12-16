@@ -1,0 +1,502 @@
+{
+ "title": [
+  "AI 안경 끼고 흉가 간",
+  "유튜버 소름 돋은 이유"
+ ],
+ "source": "유튜브 Extreme han '지금 여기에 귀신이 있습니까?'(12.11), 같은 영상 댓글, 더쿠",
+ "cover_t": 24.4,
+ "scenes": [
+  {
+   "tts": "src/tts/a00.mp3",
+   "shots": [
+    {
+     "type": "titlecard",
+     "text": "AI 안경 끼고 흉가 간 유튜버 소름 돋은 이유",
+     "zoom": "none"
+    }
+   ],
+   "subs": []
+  },
+  {
+   "tts": "src/tts/a01.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/frames/f01.jpg",
+     "fit": "cover",
+     "sfx": "src/sfx/swipe.mp3",
+     "zoom": "in"
+    },
+    {
+     "type": "image",
+     "src": "src/frames/f02.jpg",
+     "fit": "cover",
+     "at": 1,
+     "sfx": "src/sfx/swoosh_short.mp3"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "한 공포 유튜버가 챗GPT랑",
+      "제미나이 기반 AI 안경을 쓰고"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "오래 비어 있던",
+      "흉가에 들어갔습니다"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": [
+    {
+     "src": "src/tts/a02.mp3"
+    },
+    {
+     "src": "src/tts/f03.mp3"
+    }
+   ],
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/frames/f03.jpg",
+     "fit": "cover",
+     "sfx": "src/sfx/swipe.mp3"
+    },
+    {
+     "type": "image",
+     "src": "src/frames/f04.jpg",
+     "fit": "cover",
+     "at": 2,
+     "sfx": "src/sfx/dudung.mp3",
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "그런데 현관 안쪽에서",
+      "갑자기 소리가 났고요"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "앞에 뭐가 있냐고 물었더니"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"앞쪽 문 안쪽에,",
+      "파란색 상의를 입은 형체가\""
+     ],
+     "style": "cmt"
+    },
+    {
+     "lines": [
+      "\"몸을 숙이고 있어요\""
+     ],
+     "style": "cmt"
+    }
+   ]
+  },
+  {
+   "tts": [
+    {
+     "src": "src/tts/a04.mp3"
+    },
+    {
+     "src": "src/tts/f05.mp3"
+    }
+   ],
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/frames/f05.jpg",
+     "fit": "cover",
+     "sfx": "src/sfx/swipe.mp3",
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "여자냐, 몇 살처럼",
+      "보이냐고 묻자"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"20대 중반으로 보여요\""
+     ],
+     "style": "cmt"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "src/sfx/chills.mp3",
+     "at_sub": 1
+    }
+   ]
+  },
+  {
+   "tts": [
+    {
+     "src": "src/tts/a06.mp3"
+    },
+    {
+     "src": "src/tts/f07.mp3"
+    }
+   ],
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/frames/f06.jpg",
+     "fit": "cover",
+     "sfx": "src/sfx/swoosh_short.mp3"
+    },
+    {
+     "type": "image",
+     "src": "src/frames/f07.jpg",
+     "fit": "cover",
+     "at": 1,
+     "sfx": "src/sfx/dudung.mp3",
+     "zoom": "in"
+    },
+    {
+     "type": "image",
+     "src": "src/frames/f08.jpg",
+     "fit": "cover",
+     "at": 2,
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "문을 열고 들어가자",
+      "더 구체적으로 말합니다"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"20대 중반 여자가",
+      "TV 앞에 쪼그려 앉아\""
+     ],
+     "style": "cmt"
+    },
+    {
+     "lines": [
+      "\"당신을 바라보고 있어요\""
+     ],
+     "style": "red"
+    }
+   ]
+  },
+  {
+   "tts": [
+    {
+     "src": "src/tts/a08.mp3"
+    },
+    {
+     "src": "src/tts/f09.mp3"
+    }
+   ],
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/shisen_kowai.png",
+     "fit": "contain",
+     "shake": true,
+     "sfx": "src/sfx/boom.mp3"
+    },
+    {
+     "type": "image",
+     "src": "src/frames/f09.jpg",
+     "fit": "cover",
+     "at": 1,
+     "bw": true,
+     "fx": "wave",
+     "sfx": "src/sfx/chills.mp3",
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "착각 아니냐고 되묻자",
+      "돌아온 대답은"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"여기서 나가는 게",
+      "좋을 것 같아요\""
+     ],
+     "style": "cmt"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/a10.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/frames/f10.jpg",
+     "fit": "cover",
+     "sfx": "src/sfx/swipe.mp3"
+    },
+    {
+     "type": "image",
+     "src": "src/img/pepe_q.jpg",
+     "fit": "contain",
+     "at": 2,
+     "sfx": "src/sfx/huh.mp3"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "정작 유튜버 눈에는"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "아무것도 안 보였죠"
+     ],
+     "style": "hl"
+    },
+    {
+     "lines": [
+      "\"주차 센서처럼",
+      "감지하는 느낌인데\""
+     ],
+     "style": "quote"
+    },
+    {
+     "lines": [
+      "원리는 모르겠다고 했습니다"
+     ],
+     "style": "narr"
+    }
+   ]
+  },
+  {
+   "tts": [
+    {
+     "src": "src/tts/a11.mp3"
+    },
+    {
+     "src": "src/tts/f12.mp3"
+    }
+   ],
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/frames/f11.jpg",
+     "fit": "cover",
+     "sfx": "src/sfx/swoosh_short.mp3",
+     "zoom": "in"
+    },
+    {
+     "type": "image",
+     "src": "src/frames/f12.jpg",
+     "fit": "cover",
+     "at": 2,
+     "sfx": "src/sfx/chills.mp3",
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "지하실로 내려가서"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "몇 명이 있냐고 묻자"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"셀 수 없을 정도로",
+      "정말 많이 있어요\""
+     ],
+     "style": "cmt"
+    }
+   ]
+  },
+  {
+   "tts": [
+    {
+     "src": "src/tts/a13.mp3"
+    },
+    {
+     "src": "src/tts/f14.mp3"
+    }
+   ],
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/frames/f13.jpg",
+     "fit": "cover",
+     "sfx": "src/sfx/swipe.mp3"
+    },
+    {
+     "type": "image",
+     "src": "src/frames/f14.jpg",
+     "fit": "cover",
+     "at": 2,
+     "sfx": "src/sfx/ding.mp3",
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "내 눈엔 안 보이는데"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "너만 느낄 수 있는",
+      "거냐고 묻자"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"네, 맞아요.\""
+     ],
+     "style": "red"
+    }
+   ]
+  },
+  {
+   "tts": [
+    {
+     "src": "src/tts/a15.mp3"
+    },
+    {
+     "src": "src/tts/f16.mp3"
+    }
+   ],
+   "shots": [
+    {
+     "type": "comments",
+     "items": [
+      [
+       "와 컨텐츠 좀 신선했다",
+       901
+      ],
+      [
+       "지하실에서 어지간한 사람이였으면 소리지르면서 뛰쳐올라왔음..ㅠㅋㅋㅋㅋ",
+       319
+      ]
+     ],
+     "fx": "whip",
+     "sfx": "src/sfx/swipe.mp3",
+     "zoom": "none"
+    },
+    {
+     "type": "comments",
+     "items": [
+      [
+       "지하실에 사람형체 여러개가 쳐다보고 있다고 말한게 진짜 이 영상 중에 제일 무서웠네요",
+       410
+      ]
+     ],
+     "at": 2,
+     "sfx": "src/sfx/ding.mp3",
+     "zoom": "none"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "영상은 나흘 만에",
+      "49만 회를 넘겼고"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "댓글에선 이런 반응이 나왔습니다"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"지하실에 사람 형체 여러 개가",
+      "쳐다보고 있다고 말한 게\""
+     ],
+     "style": "cmt"
+    },
+    {
+     "lines": [
+      "\"진짜 이 영상 중에",
+      "제일 무서웠네요\""
+     ],
+     "style": "cmt"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/a17.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/frames/f15.jpg",
+     "fit": "cover",
+     "bubble": "AI는 실수할 수 있습니다",
+     "by": 560,
+     "sfx": "src/sfx/pop2.mp3"
+    },
+    {
+     "type": "image",
+     "src": "src/img/clap_girl.png",
+     "fit": "contain",
+     "at": 2,
+     "sfx": "src/sfx/tada.mp3",
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "영상 속 AI 답변엔"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "AI는 실수할 수 있다는",
+      "문구가 붙어 있었는데요"
+     ],
+     "style": "white"
+    },
+    {
+     "lines": [
+      "AI가 본 건",
+      "귀신일까요, 착각일까요?"
+     ],
+     "style": "hl"
+    }
+   ]
+  }
+ ]
+}
