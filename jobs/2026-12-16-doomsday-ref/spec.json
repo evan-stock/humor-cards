@@ -1,0 +1,428 @@
+{
+ "title": [
+  "오늘 개봉한 어벤져스",
+  "호프한테도 밀린 이유"
+ ],
+ "source": "펨코 포텐 '어벤져스 둠스데이 vs 호프 점수 대결'(12.16)·같은 글 댓글, 메타크리틱·로튼토마토, MarvelKorea·플러스엠 공식 예고편",
+ "cover_t": 5.0,
+ "scenes": [
+  {
+   "tts": "src/tts/a00.mp3",
+   "shots": [
+    {
+     "type": "titlecard",
+     "text": "어벤져스가 호프한테 졌다고요?",
+     "zoom": "none"
+    }
+   ],
+   "subs": []
+  },
+  {
+   "tts": "src/tts/a01.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/frames/d_40.jpg",
+     "fit": "cover",
+     "sfx": "src/sfx/swipe.mp3",
+     "zoom": "in"
+    },
+    {
+     "type": "image",
+     "src": "src/frames/d_82.jpg",
+     "fit": "cover",
+     "at": 1,
+     "sfx": "src/sfx/swoosh_short.mp3"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "오늘 국내 개봉한",
+      "어벤져스 둠스데이"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "해외 평론가 점수가",
+      "먼저 공개됐는데요"
+     ],
+     "style": "narr"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/a02.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/frames/s_meta_dd.jpg",
+     "fit": "cover",
+     "sfx": "src/sfx/dudung.mp3",
+     "zoom": "in"
+    },
+    {
+     "type": "image",
+     "src": "src/frames/s_rt_dd.jpg",
+     "fit": "cover",
+     "at": 1,
+     "sfx": "src/sfx/swoosh_short.mp3",
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "메타크리틱 41점"
+     ],
+     "style": "white"
+    },
+    {
+     "lines": [
+      "로튼토마토 51%"
+     ],
+     "style": "white"
+    },
+    {
+     "lines": [
+      "역대 어벤져스 시리즈 중",
+      "가장 낮은 점수입니다"
+     ],
+     "style": "red"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "src/sfx/boom.mp3",
+     "at_sub": 2
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/a03.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/frames/d_48.jpg",
+     "fit": "cover",
+     "bw": true,
+     "fx": "wave",
+     "sfx": "src/sfx/chills.mp3",
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "그전까지 최저였던",
+      "에이지 오브 울트론도"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "75%였죠"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/a04.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/frames/h_36.jpg",
+     "fit": "cover",
+     "sfx": "src/sfx/swipe.mp3"
+    },
+    {
+     "type": "image",
+     "src": "src/frames/h_99.5.jpg",
+     "fit": "cover",
+     "at": 1,
+     "sfx": "src/sfx/dudung.mp3",
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "그런데 비교 대상으로",
+      "끌려온 영화가 있습니다"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "올해 개봉한",
+      "나홍진 감독의 '호프'"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/a05.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/frames/h_48.jpg",
+     "fit": "cover",
+     "sfx": "src/sfx/swipe.mp3",
+     "zoom": "in"
+    },
+    {
+     "type": "image",
+     "src": "src/frames/s_meta_hope.jpg",
+     "fit": "cover",
+     "at": 2,
+     "sfx": "src/sfx/ding.mp3",
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "국내에선 호불호가 갈리며"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "망작 소리까지 들었는데"
+     ],
+     "style": "red"
+    },
+    {
+     "lines": [
+      "해외 점수는 메타크리틱 67점,",
+      "로튼토마토 79%로"
+     ],
+     "style": "white"
+    },
+    {
+     "lines": [
+      "둠스데이를 가볍게 이겼죠"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/a06.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/frames/d_42.5.jpg",
+     "fit": "cover",
+     "bw": true,
+     "fx": "wave",
+     "sfx": "src/sfx/chills.mp3",
+     "zoom": "in"
+    },
+    {
+     "type": "image",
+     "src": "src/img/angry_woman.png",
+     "fit": "contain",
+     "shake": true,
+     "at": 1,
+     "sfx": "src/sfx/boom.mp3"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "평론가들은"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"캐릭터만 잔뜩 나오고",
+      "이야기가 없다\""
+     ],
+     "style": "quote"
+    },
+    {
+     "lines": [
+      "\"추억팔이에 기댄다\"고",
+      "꼬집었고요"
+     ],
+     "style": "quote"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/a07.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/frames/d_93.jpg",
+     "fit": "cover",
+     "sfx": "src/sfx/sparkle.mp3",
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "그나마 로다주의",
+      "닥터 둠만큼은"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "대부분 칭찬했습니다"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": [
+    {
+     "src": "src/tts/a08.mp3"
+    },
+    {
+     "src": "src/tts/f08.mp3"
+    }
+   ],
+   "shots": [
+    {
+     "type": "comments",
+     "items": [
+      [
+       "호프 대승",
+       364
+      ]
+     ],
+     "fx": "whip",
+     "sfx": "src/sfx/swipe.mp3",
+     "zoom": "none"
+    },
+    {
+     "type": "comments",
+     "items": [
+      [
+       "호프 대승",
+       364
+      ],
+      [
+       "호프한테도 졌다고????????????????",
+       null
+      ]
+     ],
+     "at": 2,
+     "sfx": "src/sfx/pop2.mp3",
+     "zoom": "none"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "커뮤니티 반응도",
+      "뜨거웠는데요"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"호프 대승\""
+     ],
+     "style": "cmt"
+    },
+    {
+     "lines": [
+      "\"호프한테도 졌다고?\""
+     ],
+     "style": "cmt"
+    }
+   ]
+  },
+  {
+   "tts": [
+    {
+     "src": "src/tts/a09.mp3"
+    },
+    {
+     "src": "src/tts/f09.mp3"
+    }
+   ],
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/pepe_q.jpg",
+     "fit": "contain",
+     "sfx": "src/sfx/huh.mp3"
+    },
+    {
+     "type": "comments",
+     "items": [
+      [
+       "보고왔는데 ㅅㅂ 아무리 둠데가 구려도 호프급은 아니야;;;; 호프는 그냥 추격씬부터가 말이 안되잖아",
+       null
+      ]
+     ],
+     "at": 1,
+     "sfx": "src/sfx/ding.mp3",
+     "zoom": "none"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "반면 직접 보고 온 사람 중엔",
+      "이런 반박도 있었습니다"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"아무리 둠스데이가 구려도",
+      "호프급은 아니야\""
+     ],
+     "style": "cmt"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/a10.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/frames/d_78.jpg",
+     "fit": "cover",
+     "sfx": "src/sfx/swoosh_short.mp3",
+     "zoom": "in"
+    },
+    {
+     "type": "image",
+     "src": "src/img/clap_girl.png",
+     "fit": "contain",
+     "at": 1,
+     "sfx": "src/sfx/tada.mp3",
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "평론가 점수,",
+      "믿고 거르실 건가요?"
+     ],
+     "style": "white"
+    },
+    {
+     "lines": [
+      "그래도",
+      "보러 가실 건가요?"
+     ],
+     "style": "hl"
+    }
+   ]
+  }
+ ]
+}

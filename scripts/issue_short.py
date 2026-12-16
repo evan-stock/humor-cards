@@ -81,7 +81,7 @@ def comments(items, hl=None):
             pre = text.split(hl)[0]; x0 = 170 + d.textlength(pre, font=fT)
             d.rectangle((x0 - 10, ty - 6, x0 + d.textlength(hl, font=fT) + 10, ty + 72), outline=(235, 30, 30), width=6)
         ly = ty + 76 * len(lines) + 14
-        d.text((170, ly), f'좋아요 {likes}개     답글 달기', font=fS, fill=(150, 150, 156))
+        d.text((170, ly), (f'좋아요 {likes}개     ' if likes is not None else '') + '답글 달기', font=fS, fill=(150, 150, 156))
         d.text((W - 70, y + 60), '♡', font=ImageFont.truetype(PB, 46), fill=(170, 170, 176), anchor='mt')
         y = ly + 110
     return im
