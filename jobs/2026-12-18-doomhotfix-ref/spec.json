@@ -1,0 +1,72 @@
+{
+ "title": ["개봉하자마자", "핫픽스설 터진 둠스데이"],
+ "source": "X 루소 '다음 주엔 달라질 수도' 발언 번역 글(12.16)·같은 글 인용 반응, 루리웹 유머 BEST 댓글(12.17), PopcornOnX 재촬영설(12.17), 로튼토마토(12.17 44%), Netflix Junkie 팩트체크(12.16), MarvelKorea 코리아 스페셜 예고편, 이라스토야",
+ "cover_t": 4.0,
+ "scenes": [
+  {"tts": "src/tts/a00.mp3",
+   "shots": [{"type": "titlecard", "text": "개봉한 영화에 핫픽스가?", "zoom": "none"}],
+   "subs": []},
+  {"tts": "src/tts/a01.mp3",
+   "shots": [
+    {"type": "image", "src": "src/frames/c_20.3.jpg", "fit": "cover", "sfx": "src/sfx/swipe.mp3", "zoom": "in"},
+    {"type": "image", "src": "src/shots/rt44.png", "fit": "contain", "bg": [255,255,255], "at": 1, "sfx": "src/sfx/dudung.mp3", "zoom": "in"}],
+   "subs": [
+    {"lines": ["전 세계 최초로 한국에서", "개봉한 어벤져스 둠스데이"], "style": "narr"},
+    {"lines": ["로튼토마토 44%"], "style": "white"},
+    {"lines": ["마블 스튜디오", "역대 최저 점수"], "style": "red"}],
+   "sfx": [{"src": "src/sfx/boom.mp3", "at_sub": 2}]},
+  {"tts": "src/tts/a02.mp3",
+   "shots": [{"type": "image", "src": "src/shots/russo_full.png", "fit": "contain", "bg": [255,255,255], "sfx": "src/sfx/keyboard_big.mp3", "zoom": "in"}],
+   "subs": [{"lines": ["그런데 개봉하자마자", "이런 글이 퍼졌습니다"], "style": "narr"}]},
+  {"tts": "src/tts/a03.mp3",
+   "shots": [{"type": "image", "src": "src/shots/russo_text.png", "fit": "contain", "bg": [255,255,255], "sfx": "src/sfx/pop2.mp3", "zoom": "in"}],
+   "subs": [
+    {"lines": ["조 루소 감독이"], "style": "narr"},
+    {"lines": ["\"이번 주에 보는 영화가", "다음 주엔 달라질 수도\""], "style": "quote"}]},
+  {"tts": [{"src": "src/tts/a04.mp3"}, {"src": "src/tts/f04.mp3"}],
+   "shots": [
+    {"type": "image", "src": "src/frames/c_17.5.jpg", "fit": "cover", "sfx": "src/sfx/snap.mp3", "sfx_db": -8, "zoom": "in"},
+    {"type": "image", "src": "src/shots/patch_reply.png", "fit": "contain", "bg": [255,255,255], "at": 1, "fx": "whip", "sfx": "src/sfx/swipe.mp3", "zoom": "none"},
+    {"type": "comments", "items": [["와 데이원!", 32]], "at": 2, "sfx": "src/sfx/pop2.mp3", "zoom": "none"}],
+   "subs": [
+    {"lines": ["커뮤니티는 곧바로", "게임 취급을 시작했는데요"], "style": "narr"},
+    {"lines": ["\"역사상 처음으로", "패치가 나온 영화\""], "style": "cmt"},
+    {"lines": ["\"와, 데이원!\""], "style": "cmt"}]},
+  {"tts": "src/tts/a05.mp3",
+   "shots": [
+    {"type": "image", "src": "src/frames/c_82.5.jpg", "fit": "cover", "bw": true, "fx": "wave", "sfx": "src/sfx/chills.mp3", "zoom": "in"},
+    {"type": "image", "src": "src/img/pepe_q.jpg", "fit": "contain", "at": 1, "sfx": "src/sfx/huh.mp3", "zoom": "in"}],
+   "subs": [
+    {"lines": ["그런데 이 말,", "사실이 아니었습니다"], "style": "red"},
+    {"lines": ["해외 팩트체크 매체에 따르면"], "style": "narr"},
+    {"lines": ["마블 공식 인터뷰 원본엔", "그런 발언이 없었다고"], "style": "hl"}]},
+  {"tts": "src/tts/a06.mp3",
+   "shots": [
+    {"type": "image", "src": "src/shots/popcorn_text.png", "fit": "contain", "bg": [255,255,255], "sfx": "src/sfx/dudung.mp3", "zoom": "in"},
+    {"type": "image", "src": "src/frames/c_84.2.jpg", "fit": "cover", "at": 1, "sfx": "src/sfx/snap.mp3", "sfx_db": -8, "zoom": "in"}],
+   "subs": [
+    {"lines": ["그리고 오늘은", "긴급 재촬영설까지"], "style": "narr"},
+    {"lines": ["\"케빈 파이기가 루소 형제와", "긴급 회의\""], "style": "quote"},
+    {"lines": ["\"닥터 둠 장면 추가\""], "style": "quote"}]},
+  {"tts": "src/tts/a07.mp3",
+   "shots": [{"type": "image", "src": "src/frames/c_61.5.jpg", "fit": "cover", "bw": true, "fx": "wave", "sfx": "src/sfx/chills.mp3", "zoom": "in"}],
+   "subs": [
+    {"lines": ["다만 출처는", "'익명의 관계자'뿐"], "style": "hl"},
+    {"lines": ["마블도 주요 매체도", "확인한 건 없습니다"], "style": "red"}]},
+  {"tts": "src/tts/a08.mp3",
+   "shots": [
+    {"type": "image", "src": "src/frames/c_56.3.jpg", "fit": "cover", "sfx": "src/sfx/swoosh_short.mp3", "zoom": "in"},
+    {"type": "image", "src": "src/img/movie_students.png", "fit": "contain", "at": 1, "sfx": "src/sfx/ding.mp3", "zoom": "in"}],
+   "subs": [
+    {"lines": ["물론 개봉 후 패치된 영화가", "아예 없던 건 아닙니다"], "style": "narr"},
+    {"lines": ["2019년 '캣츠'는 개봉 직후"], "style": "white"},
+    {"lines": ["CG 고친 수정본을", "극장에 다시 보냈죠"], "style": "hl"}]},
+  {"tts": "src/tts/a09.mp3",
+   "shots": [
+    {"type": "image", "src": "src/frames/c_94.5.jpg", "fit": "cover", "sfx": "src/sfx/snap.mp3", "sfx_db": -8, "zoom": "in"},
+    {"type": "image", "src": "src/img/clap_girl.png", "fit": "contain", "at": 1, "sfx": "src/sfx/tada.mp3", "zoom": "in"}],
+   "subs": [
+    {"lines": ["둠스데이 핫픽스,", "진짜 나올까요?"], "style": "white"},
+    {"lines": ["그냥 밈으로", "끝날까요?"], "style": "hl"}]}
+ ]
+}
