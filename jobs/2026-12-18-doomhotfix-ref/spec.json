@@ -1,10 +1,10 @@
 {
- "title": ["개봉하자마자", "핫픽스설 터진 둠스데이"],
+ "title": ["개봉하자마자", "재촬영설 터진 둠스데이"],
  "source": "X 루소 '다음 주엔 달라질 수도' 발언 번역 글(12.16)·같은 글 인용 반응, 루리웹 유머 BEST 댓글(12.17), PopcornOnX 재촬영설(12.17), 로튼토마토(12.17 44%), Netflix Junkie 팩트체크(12.16), MarvelKorea 코리아 스페셜 예고편, 이라스토야",
  "cover_t": 4.0,
  "scenes": [
-  {"tts": "src/tts/a00.mp3",
-   "shots": [{"type": "titlecard", "text": "개봉한 영화에 핫픽스가?", "zoom": "none"}],
+  {"tts": "src/tts/b00.mp3",
+   "shots": [{"type": "titlecard", "text": "개봉한 영화를 재촬영?", "zoom": "none"}],
    "subs": []},
   {"tts": "src/tts/a01.mp3",
    "shots": [
@@ -61,12 +61,12 @@
     {"lines": ["물론 개봉 후 패치된 영화가", "아예 없던 건 아닙니다"], "style": "narr"},
     {"lines": ["2019년 '캣츠'는 개봉 직후"], "style": "white"},
     {"lines": ["CG 고친 수정본을", "극장에 다시 보냈죠"], "style": "hl"}]},
-  {"tts": "src/tts/a09.mp3",
+  {"tts": "src/tts/b09.mp3",
    "shots": [
     {"type": "image", "src": "src/frames/c_94.5.jpg", "fit": "cover", "sfx": "src/sfx/snap.mp3", "sfx_db": -8, "zoom": "in"},
     {"type": "image", "src": "src/img/clap_girl.png", "fit": "contain", "at": 1, "sfx": "src/sfx/tada.mp3", "zoom": "in"}],
    "subs": [
-    {"lines": ["둠스데이 핫픽스,", "진짜 나올까요?"], "style": "white"},
+    {"lines": ["둠스데이 재촬영,", "진짜 할까요?"], "style": "white"},
     {"lines": ["그냥 밈으로", "끝날까요?"], "style": "hl"}]}
  ]
 }
