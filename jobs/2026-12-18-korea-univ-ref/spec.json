@@ -1,0 +1,415 @@
+{
+ "title": [
+  "고려대 탄핵 규탄 의결에",
+  "또 화난 '그 커뮤' 반응"
+ ],
+ "source": "뽐뿌 자유게시판 글·댓글 캡처(12.17~18, 에펨코리아 '고려대 총회에 또 화난 커뮤' 글 경유), 에펨코리아 댓글, 경향신문·연합뉴스 사진, KUTV 중계 화면, 신아일보 기사(12.18), 이라스토야",
+ "cover_t": 9.0,
+ "scenes": [
+  {
+   "tts": "src/tts/t0.mp3",
+   "shots": [
+    {
+     "type": "titlecard",
+     "text": "새벽 3시 고려대 학생총회",
+     "zoom": "none"
+    }
+   ],
+   "subs": []
+  },
+  {
+   "tts": "src/tts/s1.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/shots/night.jpg",
+     "fit": "cover",
+     "sfx": "src/sfx/swipe.mp3",
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "어제 저녁",
+      "고려대 학생총회"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "안건은 조희대 대법원장",
+      "탄핵소추 규탄"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/s2.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/shots/kutv.jpg",
+     "fit": "cover",
+     "cy": 0.62,
+     "sfx": "src/sfx/snap.mp3",
+     "sfx_db": -8,
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "기말고사 기간, 추위에도",
+      "학생들이 몰려"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "새벽 1시",
+      "정족수 2천 명 채움"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/s3.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/shots/kutv.jpg",
+     "fit": "contain",
+     "bg": [
+      0,
+      0,
+      0
+     ],
+     "sfx": "src/sfx/dudung.mp3",
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "새벽 3시 표결 결과"
+     ],
+     "style": "white"
+    },
+    {
+     "lines": [
+      "2,201명 중",
+      "2,166명 찬성"
+     ],
+     "style": "hl"
+    },
+    {
+     "lines": [
+      "찬성률 98.4%"
+     ],
+     "style": "red"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "src/sfx/boom.mp3",
+     "at_sub": 2
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/s4.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/img/angry_woman.png",
+     "fit": "contain",
+     "shake": true,
+     "sfx": "src/sfx/boom.mp3",
+     "zoom": "in"
+    },
+    {
+     "type": "image",
+     "src": "src/shots/post1.png",
+     "fit": "contain",
+     "bg": [
+      255,
+      255,
+      255
+     ],
+     "at": 1,
+     "sfx": "src/sfx/keyboard_big.mp3",
+     "zoom": "in"
+    },
+    {
+     "type": "image",
+     "src": "src/img/pepe_q.jpg",
+     "fit": "contain",
+     "at": 2,
+     "sfx": "src/sfx/huh.mp3",
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "그러자 '그 커뮤'가",
+      "또 발끈했습니다"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"새벽 3시에 의결이라..",
+      "특정세력만 모인거잖아\""
+     ],
+     "style": "quote"
+    },
+    {
+     "lines": [
+      "2천 명이 특정 세력이면",
+      "그 세력 꽤 크네요 ㅋㅋ"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/s5.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/shots/post1b.png",
+     "fit": "contain",
+     "bg": [
+      255,
+      255,
+      255
+     ],
+     "bw": true,
+     "fx": "wave",
+     "sfx": "src/sfx/chills.mp3",
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "\"계엄 해제까지도",
+      "3시간도 안 걸렸는데...\""
+     ],
+     "style": "quote"
+    },
+    {
+     "lines": [
+      "대법원장 탄핵 얘기에",
+      "갑자기 계엄?"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "왜 나오는지는",
+      "아무도 모릅니다"
+     ],
+     "style": "hl"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/s6.mp3",
+   "shots": [
+    {
+     "type": "comments",
+     "items": [
+      [
+       "저 시간에 삼권분립 공부나 하지 ㅋㅋ",
+       6
+      ],
+      [
+       "날치기 수준",
+       1
+      ]
+     ],
+     "hl": "삼권분립 공부나 하지",
+     "fx": "whip",
+     "sfx": "src/sfx/swipe.mp3",
+     "zoom": "none"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "\"저 시간에 삼권분립",
+      "공부나 하지 ㅋㅋ\""
+     ],
+     "style": "cmt"
+    },
+    {
+     "lines": [
+      "학생들이 반대한 게 바로"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "사법부 흔드는 탄핵",
+      "인데 말이죠"
+     ],
+     "style": "red"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "src/sfx/smack.mp3",
+     "at_sub": 2
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/s7.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/shots/post_mb.png",
+     "fit": "contain",
+     "bg": [
+      255,
+      255,
+      255
+     ],
+     "sfx": "src/sfx/snap.mp3",
+     "sfx_db": -8,
+     "zoom": "in"
+    },
+    {
+     "type": "image",
+     "src": "src/shots/post_gyeom.png",
+     "fit": "contain",
+     "bg": [
+      255,
+      255,
+      255
+     ],
+     "at": 1,
+     "sfx": "src/sfx/keyboard_big.mp3",
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "\"역시 이명박 학교\""
+     ],
+     "style": "quote"
+    },
+    {
+     "lines": [
+      "\"계엄이 성공했어야",
+      "되나?\""
+     ],
+     "style": "quote"
+    },
+    {
+     "lines": [
+      "마음에 안 들면 학교째 낙인",
+      "늘 보던 그 패턴"
+     ],
+     "style": "hl"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "src/sfx/dudung.mp3",
+     "at_sub": 2
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/s8.mp3",
+   "shots": [
+    {
+     "type": "comments",
+     "items": [
+      [
+       "계엄 잘못한거 처벌받고 있는거랑 민주당 못하니까 욕하는거랑 왜 동일시하는거냐;;; 계엄은 계엄이고 국정운영 못하는건 못하는건데",
+       319
+      ]
+     ],
+     "hl": "계엄은 계엄이고",
+     "fx": "whip",
+     "sfx": "src/sfx/swipe.mp3",
+     "zoom": "none"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "다른 커뮤니티는",
+      "어이없다는 반응"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"고대생한테",
+      "공부하라 시전중 ㅋㅋ\""
+     ],
+     "style": "cmt"
+    },
+    {
+     "lines": [
+      "\"계엄은 계엄이고",
+      "못하는 건 못하는 건데\""
+     ],
+     "style": "cmt"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "src/sfx/ding.mp3",
+     "at_sub": 2
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/s9.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/shots/night.jpg",
+     "fit": "cover",
+     "sfx": "src/sfx/snap.mp3",
+     "sfx_db": -8,
+     "zoom": "out"
+    },
+    {
+     "type": "image",
+     "src": "src/img/clap_girl.png",
+     "fit": "contain",
+     "at": 1,
+     "sfx": "src/sfx/tada.mp3",
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "추위 속 새벽까지 남은",
+      "학생 2천 명"
+     ],
+     "style": "white"
+    },
+    {
+     "lines": [
+      "'그 커뮤' 반응",
+      "어떻게 보시나요?"
+     ],
+     "style": "hl"
+    }
+   ]
+  }
+ ]
+}
