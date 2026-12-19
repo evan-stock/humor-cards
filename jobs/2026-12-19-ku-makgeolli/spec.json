@@ -1,0 +1,380 @@
+{
+ "title": [
+  "고대생 밥 1300인분에",
+  "'막걸리 선거'라던 시의원"
+ ],
+ "source": "디시인사이드 실시간 베스트(491128) 캡처, 해당 시의원 X 게시글 캡처(12.17, 삭제), 세계일보(12.18), 연합뉴스 사진, KUTV 중계 화면, 이라스토야",
+ "cover_t": 7.0,
+ "scenes": [
+  {
+   "tts": "src/tts/t0.mp3",
+   "shots": [
+    {
+     "type": "titlecard",
+     "text": "고대생 밥 1300인분이 막걸리 선거?",
+     "zoom": "none"
+    }
+   ],
+   "subs": []
+  },
+  {
+   "tts": "src/tts/s1.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/shots/night.jpg",
+     "fit": "cover",
+     "sfx": "src/sfx/swipe.mp3",
+     "zoom": "in"
+    },
+    {
+     "type": "image",
+     "src": "src/shots/kutv.jpg",
+     "fit": "cover",
+     "cy": 0.62,
+     "at": 2,
+     "sfx": "src/sfx/snap.mp3",
+     "sfx_db": -8,
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "17일 밤",
+      "고려대 학생총회"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "조희대 대법원장",
+      "탄핵 규탄 자리"
+     ],
+     "style": "hl"
+    },
+    {
+     "lines": [
+      "정족수 2천 명 채우려",
+      "추위 속 몇 시간 버팀"
+     ],
+     "style": "white"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/s2.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/shots/tweet.png",
+     "fit": "contain",
+     "bg": [
+      255,
+      255,
+      255
+     ],
+     "sfx": "src/sfx/keyboard_big.mp3",
+     "zoom": "in"
+    },
+    {
+     "type": "image",
+     "src": "src/shots/tweet_top_box.png",
+     "fit": "contain",
+     "bg": [
+      255,
+      255,
+      255
+     ],
+     "at": 1,
+     "sfx": "src/sfx/pop2.mp3",
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "그런데 민주당 소속",
+      "경주시의원이 올린 글"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"함박·싸이버거·와퍼",
+      "식사 1300인분은\""
+     ],
+     "style": "quote"
+    },
+    {
+     "lines": [
+      "'고무신 선거'",
+      "'막걸리 선거' 같다"
+     ],
+     "style": "red"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "src/sfx/dudung.mp3",
+     "at_sub": 2
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/s3.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/shots/picket.png",
+     "fit": "contain",
+     "bg": [
+      0,
+      0,
+      0
+     ],
+     "sfx": "src/sfx/swipe.mp3",
+     "zoom": "in"
+    },
+    {
+     "type": "image",
+     "src": "src/shots/tweet_bottom_box.png",
+     "fit": "contain",
+     "bg": [
+      255,
+      255,
+      255
+     ],
+     "at": 1,
+     "sfx": "src/sfx/pop2.mp3",
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "총회 불참 피켓 든",
+      "학생들 사진 붙이고"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"용감한 대학생분들",
+      "응원합니다\""
+     ],
+     "style": "quote"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/s4.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/shots/tweet_top_box.png",
+     "fit": "contain",
+     "bg": [
+      255,
+      255,
+      255
+     ],
+     "bw": true,
+     "fx": "wave",
+     "sfx": "src/sfx/chills.mp3",
+     "zoom": "in"
+    },
+    {
+     "type": "image",
+     "src": "src/img/angry_woman.png",
+     "fit": "contain",
+     "shake": true,
+     "at": 1,
+     "sfx": "src/sfx/boom.mp3",
+     "zoom": "in"
+    },
+    {
+     "type": "image",
+     "src": "src/img/pepe_q.jpg",
+     "fit": "contain",
+     "at": 2,
+     "sfx": "src/sfx/huh.mp3",
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "글이 퍼지자",
+      "고대 커뮤니티 들끓음"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"추운 날 그 정도",
+      "음식도 못 먹나\""
+     ],
+     "style": "cmt"
+    },
+    {
+     "lines": [
+      "\"뇌물이 7000원인가",
+      "보다\" ㅋㅋ"
+     ],
+     "style": "cmt"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/s5.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/shots/news_body_box.png",
+     "fit": "contain",
+     "bg": [
+      255,
+      255,
+      255
+     ],
+     "sfx": "src/sfx/snap.mp3",
+     "sfx_db": -8,
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "알고 보니 이 밥값"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "졸업생들이 모아 준",
+      "후원금"
+     ],
+     "style": "hl"
+    },
+    {
+     "lines": [
+      "새벽까지 버틸",
+      "핫팩까지 나눠 줌"
+     ],
+     "style": "white"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "src/sfx/ding.mp3",
+     "at_sub": 1
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/s6.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/shots/news_head_box.png",
+     "fit": "contain",
+     "bg": [
+      255,
+      255,
+      255
+     ],
+     "sfx": "src/sfx/swipe.mp3",
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "결국 다음 날 아침",
+      "글 조용히 삭제 ㄷㄷ"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"다른 부분에 초점",
+      "맞추려고 지웠다\""
+     ],
+     "style": "quote"
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/s7.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/shots/news_photo.jpg",
+     "fit": "cover",
+     "sfx": "src/sfx/swoosh_short.mp3",
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "다른 커뮤니티 반응은"
+     ],
+     "style": "narr"
+    },
+    {
+     "lines": [
+      "\"윤 탄핵 때 밥·커피",
+      "준 건 다 까먹었냐\""
+     ],
+     "style": "cmt"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "src/sfx/ding.mp3",
+     "at_sub": 1
+    }
+   ]
+  },
+  {
+   "tts": "src/tts/s8.mp3",
+   "shots": [
+    {
+     "type": "image",
+     "src": "src/shots/kutv.jpg",
+     "fit": "cover",
+     "cy": 0.62,
+     "sfx": "src/sfx/snap.mp3",
+     "sfx_db": -8,
+     "zoom": "out"
+    },
+    {
+     "type": "image",
+     "src": "src/img/clap_girl.png",
+     "fit": "contain",
+     "at": 1,
+     "sfx": "src/sfx/tada.mp3",
+     "zoom": "in"
+    }
+   ],
+   "subs": [
+    {
+     "lines": [
+      "새벽 3시까지 남은",
+      "학생 2,201명"
+     ],
+     "style": "white"
+    },
+    {
+     "lines": [
+      "정말 햄버거 때문?",
+      "여러분 생각은?"
+     ],
+     "style": "hl"
+    }
+   ]
+  }
+ ]
+}
