@@ -352,10 +352,16 @@
     },
     {
      "type": "image",
-     "src": "src/img/clap_girl.png",
+     "src": "src/shots/tweet_top_box.png",
      "fit": "contain",
+     "bg": [
+      255,
+      255,
+      255
+     ],
+     "bw": true,
      "at": 1,
-     "sfx": "src/sfx/tada.mp3",
+     "sfx": "src/sfx/smack.mp3",
      "zoom": "in"
     }
    ],
@@ -369,10 +375,10 @@
     },
     {
      "lines": [
-      "정말 햄버거 때문?",
-      "여러분 생각은?"
+      "햄버거로 깎아내린 시의원님",
+      "학생 목소리부터 들으시길"
      ],
-     "style": "hl"
+     "style": "red"
     }
    ]
   }

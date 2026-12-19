@@ -18,7 +18,7 @@ SEG = {
  's5': ["알고 보니 이 밥값은,", "졸업생들이 모아 준 후원금이었습니다.", "새벽까지 버틸 핫팩도 같이 나눠 줬고요."],
  's6': ["결국 시의원은 다음 날 아침, 글을 조용히 지웠습니다.", "다른 논란에 초점을 맞추려고 지웠다는 설명인데요."],
  's7': ["한 커뮤니티에선 이런 댓글이 나왔습니다.", "윤석열 탄핵 때 밥 주고 커피 주던 건, 다 까먹었냐."],
- 's8': ["그래도 새벽 세 시, 끝까지 남은 학생은 이천이백일 명.", "이게 정말 햄버거 때문이었을까요? 여러분 생각은 어떠세요?"],
+ 's8': ["새벽 세 시까지 자리를 지킨 학생 이천이백일 명.", "이걸 햄버거 몇 개로 깎아내린 시의원님, 학생들 목소리부터 제대로 들으셨어야죠."],
 }
 S = 'src/shots/'; SFX = 'src/sfx/'
 SP = {"title": ["고대생 밥 1300인분에", "'막걸리 선거'라던 시의원"],
@@ -54,8 +54,8 @@ SP = {"title": ["고대생 밥 1300인분에", "'막걸리 선거'라던 시의�
    "sfx": [{"src": SFX+"ding.mp3", "at_sub": 1}]},
   {"tts": "src/tts/s8.mp3", "shots": [
     {"type": "image", "src": S+"kutv.jpg", "fit": "cover", "cy": 0.62, "sfx": SFX+"snap.mp3", "sfx_db": -8, "zoom": "out"},
-    {"type": "image", "src": "src/img/clap_girl.png", "fit": "contain", "at": 1, "sfx": SFX+"tada.mp3", "zoom": "in"}],
-   "subs": [{"lines": ["새벽 3시까지 남은", "학생 2,201명"], "style": "white"}, {"lines": ["정말 햄버거 때문?", "여러분 생각은?"], "style": "hl"}]},
+    {"type": "image", "src": S+"tweet_top_box.png", "fit": "contain", "bg": [255, 255, 255], "bw": True, "at": 1, "sfx": SFX+"smack.mp3", "zoom": "in"}],
+   "subs": [{"lines": ["새벽 3시까지 남은", "학생 2,201명"], "style": "white"}, {"lines": ["햄버거로 깎아내린 시의원님", "학생 목소리부터 들으시길"], "style": "red"}]},
  ]}
 os.makedirs(f'{J}/src/tts', exist_ok=True)
 for sc in SP['scenes']:
