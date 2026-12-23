@@ -92,9 +92,13 @@ def publish_carousel(image_urls, caption):
         _wait_ready(one)
         mid = _publish(one, caption)
         return mid, _permalink(mid)
-    children = [_req("POST", f"{ig}/media", image_url=u, is_carousel_item=True)["id"] for u in image_urls[:10]]
-    for c in children:
-        _wait_ready(c)
+    # .mp4 는 영상 장(60초 이하)으로 올린다. 영상은 처리 시간이 걸려 더 오래 기다린다
+    vid = [u.lower().endswith(".mp4") for u in image_urls[:10]]
+    children = [_req("POST", f"{ig}/media", is_carousel_item=True,
+                     **({"media_type": "VIDEO", "video_url": u} if v else {"image_url": u}))["id"]
+                for u, v in zip(image_urls, vid)]
+    for c, v in zip(children, vid):
+        _wait_ready(c, tries=30 if v else 10)
     car = _req("POST", f"{ig}/media", media_type="CAROUSEL", children=",".join(children), caption=caption)["id"]
     _wait_ready(car)
     time.sleep(5)
