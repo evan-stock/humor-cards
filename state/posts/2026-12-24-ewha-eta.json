@@ -4,7 +4,7 @@
  "account": "@kk.sanghoe",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "approved",
+ "status": "published",
  "created_at": "2026-12-24T15:50:06.039575+09:00",
  "publish_at": "2026-12-24T16:00:00+09:00",
  "topic": "“아니 거긴 여자들의 디씨라니까 뭔”",
@@ -17,5 +17,8 @@
   "jobs/2026-12-24-ewha-eta/out/03.jpg"
  ],
  "preview": "",
- "format": "carousel"
+ "format": "carousel",
+ "ig_media_id": "18109458476635903",
+ "permalink": "https://www.instagram.com/p/DhUnm_Co79x/",
+ "published_at": "2026-12-24T16:01:51.400106+09:00"
 }
