@@ -1,12 +1,13 @@
 {
+ "error": "이미지 주소를 열 수 없음(공개 주소인지 확인): https://raw.githubusercontent.com/evan-stock/humor-cards/main/jobs/2026-12-27-dongguk-meme/out/02.jpg",
  "id": "2026-12-27-dongguk-meme",
  "channel": "kksanghoe",
  "account": "@kk.sanghoe",
  "slot": "morning",
  "slot_label": "아침",
- "status": "failed",
+ "status": "published",
  "created_at": "2026-12-27T00:47:29.878364+09:00",
- "publish_at": "2026-12-27T00:47:33.312368+09:00",
+ "publish_at": "2026-12-27T00:49:53.376445+09:00",
  "topic": "\"동국대 이분은 왜 오시는데 ㅋㅋㅋㅋ\"",
  "category": "커뮤 유머",
  "source": "피드 캐러셀 10장(에타 합성 짤 7+곤룡포 실제 화면+반응). 12/27 엽 'ㅇㄹㄷ'(업로드).",
@@ -25,5 +26,7 @@
  ],
  "preview": "",
  "format": "carousel",
- "error": "이미지 주소를 열 수 없음(공개 주소인지 확인): https://raw.githubusercontent.com/evan-stock/humor-cards/main/jobs/2026-12-27-dongguk-meme/out/02.jpg"
+ "ig_media_id": "18124003268519255",
+ "permalink": "https://www.instagram.com/p/DhatlzyEVK6/",
+ "published_at": "2026-12-27T00:49:53.376445+09:00"
 }
