@@ -1,12 +1,13 @@
 {
+ "error": "컨테이너 17925361404350631 상태 ERROR",
  "id": "2026-12-29-gw-parent",
  "channel": "kksanghoe",
  "account": "@kk.sanghoe",
  "slot": "evening",
  "slot_label": "저녁",
- "status": "failed",
+ "status": "published",
  "created_at": "2026-12-29T17:43:04.210298+09:00",
- "publish_at": "2026-12-29T17:43:42.370338+09:00",
+ "publish_at": "2026-12-29T17:46:32.193725+09:00",
  "topic": "\"그거 알아서 뭐 하게요?\"",
  "category": "커뮤 유머",
  "source": "",
@@ -19,5 +20,7 @@
  ],
  "preview": "",
  "format": "carousel",
- "error": "컨테이너 17925361404350631 상태 ERROR"
+ "ig_media_id": "18139725097890053",
+ "permalink": "https://www.instagram.com/p/DhhriQdAIvl/",
+ "published_at": "2026-12-29T17:46:32.193725+09:00"
 }
