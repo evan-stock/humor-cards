@@ -4,9 +4,9 @@
  "account": "@kk.sanghoe",
  "slot": "evening",
  "slot_label": "저녁",
- "status": "pending",
+ "status": "published",
  "created_at": "2026-12-30T17:11:39.975083+09:00",
- "publish_at": "2026-12-30T17:11:40.256589+09:00",
+ "publish_at": "2026-12-30T17:18:35.537410+09:00",
  "topic": "\"조선생님은 이래 완벽한데 국XX가 문제여\"",
  "category": "커뮤 유머",
  "source": "",
@@ -20,5 +20,8 @@
   "jobs/2026-12-30-jokuk-eta/out/06.jpg"
  ],
  "preview": "",
- "format": "carousel"
+ "format": "carousel",
+ "ig_media_id": "18115772207278544",
+ "permalink": "https://www.instagram.com/p/DhkNIA5G-TV/",
+ "published_at": "2026-12-30T17:18:35.537410+09:00"
 }
